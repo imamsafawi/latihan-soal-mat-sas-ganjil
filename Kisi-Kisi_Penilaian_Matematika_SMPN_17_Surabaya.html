@@ -1,0 +1,2975 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="artifact-type" content="tool">
+  <meta name="design-style" content="briefing">
+  <title>Latihan Soal SAS Ganjil Matematika Kelas VII — SMPN 17 Surabaya</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.18.2/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.18.2/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.18.2/dist/contrib/auto-render.min.js"></script>
+  <script defer src="https://unpkg.com/lucide@1.43.0/dist/umd/lucide.min.js"></script>
+
+  <style>
+    :root {
+      color-scheme: light;
+
+      /* Page and surfaces: warm stone-white paper */
+      --background: #faf9f5;
+      --surface-container-low: #ffffff;
+      --surface-container: #f1efe8;
+      --surface-container-high: #e6e2d6;
+
+      /* Ink */
+      --on-surface: #17181a;
+      --on-surface-variant: #56585c;
+
+      /* Rules */
+      --outline: #17181a;
+      --outline-variant: #dedad0;
+      --btn-secondary-border: #c8c4b8;
+
+      /* Accents */
+      --primary: #17181a;
+      --on-primary: #faf9f5;
+      --primary-container: #f2b705;
+      --on-primary-container: #17181a;
+      --secondary: #1f4e5f;
+      --on-secondary: #ffffff;
+      --tertiary: #785008;
+      --error: #b42318;
+      --on-error: #ffffff;
+
+      /* Data series */
+      --data-1: #1f4e5f;
+      --data-2: #d99000;
+      --data-3: #2b6e52;
+      --data-4: #b84a39;
+      --data-context: #c4bfb2;
+
+      /* Semantic surfaces */
+      --positive: #2b6e52;
+      --on-positive: #ffffff;
+      --positive-bg: #e8f3ed;
+      --warning: #785008;
+      --warning-bg: #f8edd5;
+      --error-bg: #fbeae8;
+      --tag-bg: #f5e6c4;
+      --secondary-soft: #e6eff2;
+      --focus: #1f4e5f;
+
+      /* Fonts */
+      --font-headline: 'Source Serif 4', Georgia, serif;
+      --font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-label: 'Geist Mono', ui-monospace, monospace;
+
+      /* Shape */
+      --rounded: 0.25rem;
+      --rounded-lg: 0.375rem;
+      --rounded-full: 0.25rem;
+
+      /* Style effects */
+      --section-rule: 1.5px solid var(--outline);
+      --card-border: 1px solid var(--outline-variant);
+      --badge-radius: 2px;
+      --heading-tracking: -0.02em;
+      --label-tracking: 0.08em;
+      --focus-ring: 0 0 0 3px var(--primary-container), 0 0 0 5px var(--focus);
+
+      /* Type scale (Focused Tool) */
+      --display-size: clamp(1.75rem, 1.4rem + 1.2vw, 2.25rem);
+      --headline-size: clamp(1.25rem, 1.1rem + 0.5vw, 1.5rem);
+      --subhead-size: clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem);
+      --body-size: clamp(0.9375rem, 0.9rem + 0.15vw, 1rem);
+      --label-size: 0.75rem;
+
+      /* Spacing scale (4pt base) */
+      --space-xs: 0.25rem;
+      --space-sm: 0.5rem;
+      --space-md: 1rem;
+      --space-lg: 1.5rem;
+      --space-xl: 2.5rem;
+      --space-2xl: 4rem;
+
+      /* Motion */
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+      --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+      --dur-micro: 120ms;
+      --dur-short: 220ms;
+    }
+
+    /* Base reset */
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body { overflow-x: clip; margin: 0; padding: 0; }
+    header { position: static !important; }
+
+    body {
+      background-color: var(--background);
+      color: var(--on-surface);
+      font-family: var(--font-body);
+      font-size: var(--body-size);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    button, input, select, textarea {
+      font-family: inherit;
+      font-size: inherit;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--focus);
+      outline-offset: 2px;
+      box-shadow: var(--focus-ring);
+    }
+
+    .container-shell {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: var(--space-lg);
+    }
+
+    /* Dossier Header */
+    .dossier-header {
+      margin-bottom: var(--space-lg);
+    }
+
+    .dossier-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+      border-bottom: var(--section-rule);
+      padding-bottom: var(--space-sm);
+      margin-bottom: var(--space-md);
+    }
+
+    .dossier-bar-left {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-sm);
+    }
+
+    .dossier-pill {
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+      font-family: var(--font-body);
+      font-weight: 700;
+      font-size: 0.6875rem;
+      letter-spacing: var(--label-tracking);
+      text-transform: uppercase;
+      padding: var(--space-xs) var(--space-sm);
+      border-radius: var(--badge-radius);
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+    }
+
+    .dossier-meta {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .title {
+      font-family: var(--font-headline);
+      font-weight: 600;
+      font-size: var(--display-size);
+      letter-spacing: var(--heading-tracking);
+      line-height: 1.12;
+      color: var(--on-surface);
+      margin: 0;
+    }
+
+    .standfirst {
+      font-family: var(--font-body);
+      font-weight: 600;
+      font-size: var(--subhead-size);
+      color: var(--secondary);
+      margin: var(--space-xs) 0 0 0;
+      max-width: 72ch;
+    }
+
+    .meta-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-md);
+      margin-top: var(--space-md);
+      padding-top: var(--space-sm);
+      border-top: 1px solid var(--outline-variant);
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+    }
+
+    .meta-strip span strong {
+      color: var(--on-surface);
+      font-weight: 600;
+    }
+
+    /* Main Asymmetric Grid */
+    .page-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 340px;
+      gap: var(--space-lg);
+      padding: 0;
+      align-items: start;
+      overflow: visible;
+    }
+
+    .page-grid * { min-width: 0; }
+
+    /* Workspace Top Controls */
+    .workspace-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-sm) var(--space-md);
+      margin-bottom: var(--space-md);
+    }
+
+    .mode-switch {
+      display: inline-flex;
+      background: var(--surface-container);
+      padding: var(--space-xs);
+      border-radius: var(--rounded);
+      gap: var(--space-xs);
+    }
+
+    .mode-btn {
+      border: none;
+      background: transparent;
+      color: var(--on-surface-variant);
+      font-weight: 600;
+      font-size: 0.875rem;
+      padding: var(--space-xs) var(--space-md);
+      min-height: 36px;
+      border-radius: var(--rounded);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+      transition: background-color var(--dur-micro) var(--ease-out), color var(--dur-micro) var(--ease-out);
+    }
+
+    .mode-btn:hover {
+      color: var(--on-surface);
+      background: var(--surface-container-high);
+    }
+
+    .mode-btn.is-active {
+      background: var(--primary);
+      color: var(--on-primary);
+    }
+
+    .toolbar-status {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Figure Cards */
+    .figure-card {
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+    }
+
+    .question-card + .question-card {
+      margin-top: var(--space-md);
+    }
+
+    .question-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+      padding-bottom: var(--space-sm);
+      border-bottom: 1px solid var(--outline-variant);
+      margin-bottom: var(--space-md);
+    }
+
+    .question-header-left {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-sm);
+    }
+
+    .index-num {
+      font-family: var(--font-label);
+      font-weight: 600;
+      font-size: 0.875rem;
+      color: var(--on-primary-container);
+      background: var(--primary-container);
+      padding: var(--space-xs) var(--space-sm);
+      border-radius: var(--badge-radius);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .tag-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 500;
+      padding: var(--space-xs) var(--space-sm);
+      border-radius: var(--rounded);
+      background: var(--surface-container);
+      color: var(--on-surface);
+    }
+
+    .tag-chip--topic {
+      background: var(--secondary-soft);
+      color: var(--secondary);
+      font-weight: 600;
+    }
+
+    .tag-chip--level {
+      background: var(--tag-bg);
+      color: var(--tertiary);
+      font-weight: 600;
+    }
+
+    .indicator-note {
+      font-size: 0.8125rem;
+      color: var(--on-surface-variant);
+      background: var(--surface-container);
+      border-left: 3px solid var(--secondary);
+      padding: var(--space-xs) var(--space-sm);
+      margin-bottom: var(--space-md);
+      border-radius: 0 var(--rounded) var(--rounded) 0;
+    }
+
+    .indicator-note strong {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--secondary);
+      margin-right: var(--space-xs);
+    }
+
+    .question-stem {
+      font-size: 1.0625rem;
+      line-height: 1.65;
+      color: var(--on-surface);
+      margin-bottom: var(--space-md);
+    }
+
+    .question-stem p {
+      margin: 0 0 var(--space-sm) 0;
+    }
+
+    .question-stem p:last-child {
+      margin-bottom: 0;
+    }
+
+    .math-display-box {
+      background: var(--surface-container);
+      border: 1px solid var(--outline-variant);
+      border-radius: var(--rounded);
+      padding: var(--space-sm) var(--space-md);
+      margin: var(--space-sm) 0;
+      text-align: center;
+      overflow-x: auto;
+    }
+
+    .diagram-box {
+      background: var(--background);
+      border: 1px solid var(--outline-variant);
+      border-radius: var(--rounded);
+      padding: var(--space-md);
+      margin: var(--space-sm) 0 var(--space-md) 0;
+      display: flex;
+      justify-content: center;
+    }
+
+    .diagram-box svg {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    /* Options: PG & PGK */
+    .options-hint {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      color: var(--secondary);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-bottom: var(--space-sm);
+    }
+
+    .options-list {
+      display: grid;
+      gap: var(--space-sm);
+    }
+
+    .option-btn {
+      width: 100%;
+      text-align: left;
+      background: var(--surface-container-low);
+      border: 1.5px solid var(--outline-variant);
+      border-radius: var(--rounded);
+      padding: var(--space-sm) var(--space-md);
+      min-height: 48px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-md);
+      cursor: pointer;
+      color: var(--on-surface);
+      transition: background-color var(--dur-micro) var(--ease-out), box-shadow var(--dur-micro) var(--ease-out), border-color var(--dur-micro) var(--ease-out);
+    }
+
+    .option-btn:hover:not(:disabled) {
+      background: var(--surface-container);
+      border-color: var(--secondary);
+    }
+
+    .option-btn.is-selected {
+      background: var(--secondary-soft);
+      border-color: var(--secondary);
+      box-shadow: inset 3px 0 0 var(--secondary);
+    }
+
+    .option-btn.is-correct {
+      background: var(--positive-bg);
+      border-color: var(--positive);
+      box-shadow: inset 4px 0 0 var(--positive);
+    }
+
+    .option-btn.is-wrong {
+      background: var(--error-bg);
+      border-color: var(--error);
+      box-shadow: inset 4px 0 0 var(--error);
+    }
+
+    .option-btn.is-missed {
+      background: var(--warning-bg);
+      border-color: var(--warning);
+      box-shadow: inset 4px 0 0 var(--warning);
+    }
+
+    .option-btn-main {
+      display: flex;
+      align-items: center;
+      gap: var(--space-sm);
+      flex: 1;
+    }
+
+    .option-key {
+      font-family: var(--font-label);
+      font-weight: 600;
+      font-size: 0.8125rem;
+      min-width: 28px;
+      height: 28px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: var(--badge-radius);
+      background: var(--surface-container);
+      color: var(--on-surface);
+      border: 1px solid var(--outline-variant);
+      flex-shrink: 0;
+    }
+
+    .option-btn.is-selected .option-key {
+      background: var(--secondary);
+      color: var(--on-secondary);
+      border-color: var(--secondary);
+    }
+
+    .option-btn.is-correct .option-key {
+      background: var(--positive);
+      color: var(--on-positive);
+      border-color: var(--positive);
+    }
+
+    .option-btn.is-wrong .option-key {
+      background: var(--error);
+      color: var(--on-error);
+      border-color: var(--error);
+    }
+
+    .option-status-tag {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 600;
+      text-transform: uppercase;
+      flex-shrink: 0;
+    }
+
+    .option-status-tag--correct { color: var(--positive); }
+    .option-status-tag--wrong { color: var(--error); }
+    .option-status-tag--missed { color: var(--warning); }
+
+    /* Benar/Salah Table */
+    .bs-list {
+      border-top: 1.5px solid var(--outline);
+    }
+
+    .bs-row {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: var(--space-md);
+      align-items: center;
+      padding: var(--space-sm) var(--space-xs);
+      border-bottom: 1px solid var(--outline-variant);
+    }
+
+    .bs-row.is-row-correct {
+      background: var(--positive-bg);
+      padding-left: var(--space-sm);
+      padding-right: var(--space-sm);
+    }
+
+    .bs-row.is-row-wrong {
+      background: var(--error-bg);
+      padding-left: var(--space-sm);
+      padding-right: var(--space-sm);
+    }
+
+    .bs-statement {
+      display: flex;
+      gap: var(--space-sm);
+      align-items: baseline;
+    }
+
+    .bs-num {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 600;
+      color: var(--secondary);
+      flex-shrink: 0;
+    }
+
+    .bs-actions {
+      display: inline-flex;
+      gap: var(--space-xs);
+      flex-shrink: 0;
+    }
+
+    .bs-choice {
+      min-height: 44px;
+      min-width: 76px;
+      padding: var(--space-xs) var(--space-sm);
+      border: 1.5px solid var(--btn-secondary-border);
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+      font-weight: 600;
+      font-size: 0.875rem;
+      border-radius: var(--rounded);
+      cursor: pointer;
+      transition: background-color var(--dur-micro) var(--ease-out), color var(--dur-micro) var(--ease-out), border-color var(--dur-micro) var(--ease-out);
+    }
+
+    .bs-choice:hover:not(:disabled) {
+      background: var(--surface-container);
+      border-color: var(--secondary);
+    }
+
+    .bs-choice.is-selected {
+      background: var(--secondary);
+      color: var(--on-secondary);
+      border-color: var(--secondary);
+    }
+
+    .bs-choice.is-key-match {
+      background: var(--positive);
+      color: var(--on-positive);
+      border-color: var(--positive);
+    }
+
+    .bs-choice.is-key-miss {
+      background: var(--error);
+      color: var(--on-error);
+      border-color: var(--error);
+    }
+
+    .bs-feedback-label {
+      grid-column: 1 / -1;
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      margin-top: calc(-1 * var(--space-xs));
+    }
+
+    .bs-feedback-label--ok { color: var(--positive); }
+    .bs-feedback-label--err { color: var(--error); }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-xs);
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-md);
+      border-radius: var(--rounded);
+      font-weight: 600;
+      font-size: 0.9375rem;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: background-color var(--dur-micro) var(--ease-out), color var(--dur-micro) var(--ease-out), transform var(--dur-micro) var(--ease-out);
+    }
+
+    .btn:active:not(:disabled) {
+      transform: translateY(1px);
+    }
+
+    .btn:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+    }
+
+    .btn--primary {
+      background: var(--primary);
+      color: var(--on-primary);
+    }
+
+    .btn--primary:hover:not(:disabled) {
+      background: var(--secondary);
+    }
+
+    .btn--accent {
+      background: var(--secondary);
+      color: var(--on-secondary);
+    }
+
+    .btn--accent:hover:not(:disabled) {
+      background: var(--primary);
+    }
+
+    .btn--secondary {
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+      border-color: var(--btn-secondary-border);
+    }
+
+    .btn--secondary:hover:not(:disabled) {
+      background: var(--surface-container);
+    }
+
+    .btn--flag {
+      background: var(--surface-container-low);
+      color: var(--on-surface-variant);
+      border-color: var(--btn-secondary-border);
+    }
+
+    .btn--flag.is-flagged {
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+      border-color: var(--outline);
+    }
+
+    .btn--danger-outline {
+      background: var(--surface-container-low);
+      color: var(--error);
+      border-color: var(--error);
+    }
+
+    .btn--danger-outline:hover:not(:disabled) {
+      background: var(--error-bg);
+    }
+
+    .btn--danger-armed {
+      background: var(--error);
+      color: var(--on-error);
+      border-color: var(--error);
+    }
+
+    .question-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+      margin-top: var(--space-lg);
+      padding-top: var(--space-md);
+      border-top: 1px solid var(--outline-variant);
+    }
+
+    .question-actions-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-sm);
+    }
+
+    /* Pembahasan Rinci */
+    .explanation-box {
+      margin-top: var(--space-md);
+      border-radius: var(--rounded);
+      border: 1px solid var(--outline-variant);
+      background: var(--surface-container);
+      overflow: hidden;
+      animation: fadeSlideIn var(--dur-short) var(--ease-out);
+    }
+
+    @keyframes fadeSlideIn {
+      from { opacity: 0; transform: translateY(4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .explanation-banner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+      padding: var(--space-sm) var(--space-md);
+      font-weight: 700;
+      font-size: 0.9375rem;
+    }
+
+    .explanation-banner--correct {
+      background: var(--positive-bg);
+      color: var(--positive);
+      border-bottom: 1px solid var(--positive);
+    }
+
+    .explanation-banner--partial {
+      background: var(--warning-bg);
+      color: var(--warning);
+      border-bottom: 1px solid var(--warning);
+    }
+
+    .explanation-banner--wrong {
+      background: var(--error-bg);
+      color: var(--error);
+      border-bottom: 1px solid var(--error);
+    }
+
+    .explanation-body {
+      padding: var(--space-md);
+      font-size: 0.9375rem;
+      line-height: 1.65;
+    }
+
+    .explanation-key {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--secondary);
+      font-weight: 600;
+      margin-bottom: var(--space-xs);
+    }
+
+    /* Sidebar Panel */
+    .sidebar {
+      display: grid;
+      gap: var(--space-md);
+    }
+
+    .aside-box {
+      background: var(--surface-container);
+      border-top: var(--section-rule);
+      border-right: var(--card-border);
+      border-bottom: var(--card-border);
+      border-left: var(--card-border);
+      border-radius: 0 0 var(--rounded-lg) var(--rounded-lg);
+      padding: var(--space-md);
+    }
+
+    .aside-label {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: var(--label-tracking);
+      color: var(--on-surface-variant);
+      margin: 0 0 var(--space-xs) 0;
+    }
+
+    /* Timer Widget */
+    .timer-display {
+      font-family: var(--font-label);
+      font-size: 2.25rem;
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+      line-height: 1.1;
+      color: var(--on-surface);
+      margin-bottom: var(--space-sm);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .timer-display.is-warning {
+      color: var(--warning);
+    }
+
+    .timer-display.is-critical {
+      color: var(--error);
+    }
+
+    .timer-bar-track {
+      width: 100%;
+      height: 6px;
+      background: var(--surface-container-high);
+      border-radius: var(--badge-radius);
+      overflow: hidden;
+      margin-bottom: var(--space-md);
+    }
+
+    .timer-bar-fill {
+      height: 100%;
+      background: var(--secondary);
+      transition: width var(--dur-short) var(--ease-out);
+    }
+
+    .timer-bar-fill.is-warning { background: var(--primary-container); }
+    .timer-bar-fill.is-critical { background: var(--error); }
+
+    .timer-controls {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      gap: var(--space-sm);
+    }
+
+    /* Progress Stats */
+    .stats-row {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: var(--space-xs);
+      margin-top: var(--space-sm);
+      text-align: center;
+    }
+
+    .stat-mini {
+      background: var(--surface-container-low);
+      border: 1px solid var(--outline-variant);
+      border-radius: var(--rounded);
+      padding: var(--space-xs);
+    }
+
+    .stat-mini-val {
+      font-family: var(--font-headline);
+      font-weight: 700;
+      font-size: 1.25rem;
+      font-variant-numeric: tabular-nums;
+      color: var(--on-surface);
+    }
+
+    .stat-mini-lbl {
+      font-family: var(--font-label);
+      font-size: 0.6875rem;
+      text-transform: uppercase;
+      color: var(--on-surface-variant);
+    }
+
+    /* Filter Form Field */
+    .field-group {
+      display: grid;
+      gap: var(--space-xs);
+    }
+
+    .field-label {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: var(--label-tracking);
+      color: var(--on-surface);
+    }
+
+    .field-select {
+      width: 100%;
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-xl) var(--space-xs) var(--space-sm);
+      border: 1.5px solid var(--btn-secondary-border);
+      border-radius: var(--rounded);
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+      font-weight: 500;
+      cursor: pointer;
+    }
+
+    /* Question Navigator Grid (01-35) */
+    .nav-grid {
+      display: grid;
+      grid-template-columns: repeat(7, minmax(0, 1fr));
+      gap: var(--space-xs);
+      margin-top: var(--space-sm);
+    }
+
+    .nav-cell {
+      min-height: 38px;
+      padding: 0;
+      border-radius: var(--rounded);
+      border: 1px solid var(--btn-secondary-border);
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+      font-family: var(--font-label);
+      font-size: 0.75rem;
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      transition: background-color var(--dur-micro) var(--ease-out), border-color var(--dur-micro) var(--ease-out);
+    }
+
+    .nav-cell:hover {
+      border-color: var(--primary);
+      background: var(--surface-container-high);
+    }
+
+    .nav-cell.is-answered {
+      background: var(--secondary);
+      color: var(--on-secondary);
+      border-color: var(--secondary);
+    }
+
+    .nav-cell.is-flagged {
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+      border-color: var(--outline);
+    }
+
+    .nav-cell.is-graded-correct {
+      background: var(--positive);
+      color: var(--on-positive);
+      border-color: var(--positive);
+    }
+
+    .nav-cell.is-graded-partial {
+      background: var(--warning);
+      color: var(--on-primary);
+      border-color: var(--warning);
+    }
+
+    .nav-cell.is-graded-wrong {
+      background: var(--error);
+      color: var(--on-error);
+      border-color: var(--error);
+    }
+
+    .nav-cell.is-current {
+      box-shadow: 0 0 0 2px var(--background), 0 0 0 4px var(--primary);
+      z-index: 1;
+    }
+
+    .nav-cell.is-dimmed {
+      opacity: 0.35;
+    }
+
+    .nav-legend {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+      margin-top: var(--space-sm);
+      padding-top: var(--space-sm);
+      border-top: 1px solid var(--outline-variant);
+      font-family: var(--font-label);
+      font-size: 0.6875rem;
+      color: var(--on-surface-variant);
+    }
+
+    .legend-item {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+    }
+
+    .legend-swatch {
+      width: 10px;
+      height: 10px;
+      border-radius: var(--badge-radius);
+      border: 1px solid var(--btn-secondary-border);
+      display: inline-block;
+    }
+
+    .swatch-empty { background: var(--surface-container-low); }
+    .swatch-answered { background: var(--secondary); border-color: var(--secondary); }
+    .swatch-flagged { background: var(--primary-container); border-color: var(--outline); }
+    .swatch-correct { background: var(--positive); border-color: var(--positive); }
+    .swatch-wrong { background: var(--error); border-color: var(--error); }
+
+    .sidebar-actions {
+      display: grid;
+      gap: var(--space-sm);
+    }
+
+    /* Final Score Report Card */
+    .report-card {
+      background: var(--surface-container-low);
+      border: 1.5px solid var(--outline);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+      margin-bottom: var(--space-lg);
+      animation: fadeSlideIn var(--dur-short) var(--ease-out);
+    }
+
+    .report-top {
+      display: grid;
+      grid-template-columns: auto minmax(0, 1fr);
+      gap: var(--space-lg);
+      align-items: center;
+      padding-bottom: var(--space-md);
+      border-bottom: var(--section-rule);
+    }
+
+    .score-hero {
+      background: var(--surface-container);
+      border-left: 4px solid var(--primary-container);
+      padding: var(--space-md) var(--space-lg);
+      border-radius: var(--rounded);
+      min-width: 170px;
+    }
+
+    .score-hero-val {
+      font-family: var(--font-headline);
+      font-weight: 700;
+      font-size: 2.75rem;
+      line-height: 1;
+      font-variant-numeric: tabular-nums;
+      color: var(--on-surface);
+    }
+
+    .score-hero-sub {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+      text-transform: uppercase;
+      margin-top: var(--space-xs);
+    }
+
+    .verdict-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 600;
+      text-transform: uppercase;
+      padding: var(--space-xs) var(--space-sm);
+      border-radius: var(--badge-radius);
+      margin-bottom: var(--space-xs);
+    }
+
+    .verdict-badge--pass {
+      background: var(--positive-bg);
+      color: var(--positive);
+    }
+
+    .verdict-badge--retry {
+      background: var(--warning-bg);
+      color: var(--warning);
+    }
+
+    .report-summary-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: var(--space-md);
+      margin-top: var(--space-md);
+    }
+
+    .breakdown-panel {
+      background: var(--background);
+      border: 1px solid var(--outline-variant);
+      border-radius: var(--rounded);
+      padding: var(--space-md);
+    }
+
+    .breakdown-title {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--secondary);
+      margin: 0 0 var(--space-sm) 0;
+    }
+
+    .breakdown-row {
+      display: grid;
+      gap: var(--space-xs);
+      margin-bottom: var(--space-sm);
+    }
+
+    .breakdown-row:last-child {
+      margin-bottom: 0;
+    }
+
+    .breakdown-row-head {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.8125rem;
+      gap: var(--space-sm);
+    }
+
+    .breakdown-row-val {
+      font-family: var(--font-label);
+      font-variant-numeric: tabular-nums;
+      font-weight: 600;
+      color: var(--on-surface);
+    }
+
+    .breakdown-track {
+      height: 6px;
+      background: var(--surface-container);
+      border-radius: var(--badge-radius);
+      overflow: hidden;
+    }
+
+    .breakdown-fill {
+      height: 100%;
+      background: var(--data-1);
+    }
+
+    .report-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+      margin-top: var(--space-md);
+      padding-top: var(--space-md);
+      border-top: 1px solid var(--outline-variant);
+    }
+
+    .inline-notice {
+      font-size: 0.875rem;
+      padding: var(--space-sm) var(--space-md);
+      border-radius: var(--rounded);
+      background: var(--warning-bg);
+      color: var(--warning);
+      border-left: 3px solid var(--warning);
+      margin-top: var(--space-sm);
+    }
+
+    .footer-note {
+      margin-top: var(--space-xl);
+      padding-top: var(--space-md);
+      border-top: 1px solid var(--outline-variant);
+      font-size: 0.8125rem;
+      color: var(--on-surface-variant);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: var(--space-sm);
+    }
+
+    .empty-filter-box {
+      text-align: left;
+      padding: var(--space-xl);
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+    }
+
+    @media (max-width: 920px) {
+      .page-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+      .sidebar {
+        order: -1;
+      }
+      .nav-grid {
+        grid-template-columns: repeat(7, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 640px) {
+      .container-shell {
+        padding: var(--space-sm);
+      }
+      .figure-card {
+        padding: var(--space-md);
+      }
+      .report-top {
+        grid-template-columns: minmax(0, 1fr);
+      }
+      .bs-row {
+        grid-template-columns: minmax(0, 1fr);
+        gap: var(--space-sm);
+      }
+      .nav-grid {
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container-shell">
+    <header class="dossier-header">
+      <div class="dossier-bar">
+        <div class="dossier-bar-left">
+          <span class="dossier-pill">SAS GANJIL 2026/2027</span>
+          <span class="dossier-meta">SMPN 17 SURABAYA · MATEMATIKA KELAS VII</span>
+        </div>
+        <span class="dossier-meta">35 SOAL · LATIHAN INTERAKTIF 120 MENIT</span>
+      </div>
+      <h1 class="title">Latihan Soal Sumatif Akhir Semester (SAS) Ganjil Matematika</h1>
+      <p class="standfirst">
+        Bilangan Bulat, Bentuk Aljabar, serta Persamaan dan Pertidaksamaan Linear Satu Variabel — lengkap dengan timer 120 menit, pemeriksaan jawaban otomatis, kalkulasi skor diagnostik, dan pembahasan rinci.
+      </p>
+      <div class="meta-strip">
+        <span>Penyusun Kisi-Kisi: <strong>Imam Safawi, S.Si</strong></span>
+        <span>Penelaah: <strong>Anggit Dwi Kuncoro, S.Pd</strong></span>
+        <span>Bentuk Soal: <strong>24 PG · 7 PG Kompleks · 4 Benar/Salah</strong></span>
+        <span>KKTP Acuan: <strong>75,0</strong></span>
+      </div>
+    </header>
+
+    <main class="page-grid">
+      <!-- Left Main Workspace -->
+      <section aria-label="Area Pengerjaan Soal">
+        <div id="report-container"></div>
+
+        <div class="workspace-toolbar">
+          <div class="mode-switch" role="group" aria-label="Mode tampilan soal">
+            <button type="button" id="btn-view-single" class="mode-btn is-active" onclick="setViewMode('single')">
+              Tampilan Fokus (1 Soal)
+            </button>
+            <button type="button" id="btn-view-list" class="mode-btn" onclick="setViewMode('list')">
+              Tampilan Daftar
+            </button>
+          </div>
+          <div class="toolbar-status" id="workspace-status">
+            Menampilkan soal 01 dari 35
+          </div>
+        </div>
+
+        <div id="questions-container"></div>
+      </section>
+
+      <!-- Right Control & Navigation Sidebar -->
+      <aside class="sidebar" aria-label="Panel Timer dan Navigasi Soal">
+        <div class="aside-box">
+          <p class="aside-label">Pemutar Waktu (Durasi 120 Menit)</p>
+          <div class="timer-display" id="timer-display" aria-live="off">
+            <span id="timer-clock">120:00</span>
+            <span class="tag-chip" id="timer-state-tag">Aktif</span>
+          </div>
+          <div class="timer-bar-track" aria-hidden="true">
+            <div class="timer-bar-fill" id="timer-bar-fill" style="width: 100%;"></div>
+          </div>
+          <div class="timer-controls">
+            <button type="button" class="btn btn--secondary" id="btn-timer-toggle" onclick="toggleTimer()">
+              Jeda
+            </button>
+            <button type="button" class="btn btn--secondary" id="btn-timer-reset" onclick="resetTimer(this)">
+              Reset 120m
+            </button>
+          </div>
+          <div class="stats-row">
+            <div class="stat-mini">
+              <div class="stat-mini-val" id="stat-answered">0/35</div>
+              <div class="stat-mini-lbl">Terjawab</div>
+            </div>
+            <div class="stat-mini">
+              <div class="stat-mini-val" id="stat-checked">0</div>
+              <div class="stat-mini-lbl">Diperiksa</div>
+            </div>
+            <div class="stat-mini">
+              <div class="stat-mini-val" id="stat-flagged">0</div>
+              <div class="stat-mini-lbl">Ragu-ragu</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="aside-box">
+          <div class="field-group">
+            <label for="topic-filter" class="field-label">Filter Lingkup Materi</label>
+            <select id="topic-filter" class="field-select" onchange="setTopicFilter(this.value)">
+              <option value="ALL">Semua Materi (35 Soal)</option>
+              <option value="Bilangan bulat dan operasi hitungnya">Bilangan Bulat &amp; Operasi (6)</option>
+              <option value="Bentuk aljabar">Bentuk Aljabar (10)</option>
+              <option value="Sifat operasi pada bentuk aljabar">Sifat Operasi Aljabar (5)</option>
+              <option value="Persamaan linear">Persamaan Linear (13)</option>
+              <option value="Pertidaksamaan linear satu variabel">Pertidaksamaan Linear (1)</option>
+            </select>
+          </div>
+
+          <div style="margin-top: var(--space-md);">
+            <p class="aside-label">Navigasi Nomor Soal (01–35)</p>
+            <div class="nav-grid" id="nav-grid"></div>
+            <div class="nav-legend">
+              <span class="legend-item"><span class="legend-swatch swatch-empty"></span> Kosong</span>
+              <span class="legend-item"><span class="legend-swatch swatch-answered"></span> Terjawab</span>
+              <span class="legend-item"><span class="legend-swatch swatch-flagged"></span> Ragu</span>
+              <span class="legend-item"><span class="legend-swatch swatch-correct"></span> Benar</span>
+              <span class="legend-item"><span class="legend-swatch swatch-wrong"></span> Salah</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="aside-box">
+          <p class="aside-label">Evaluasi &amp; Skor Akhir</p>
+          <div class="sidebar-actions">
+            <button type="button" class="btn btn--primary" id="btn-finish-exam" onclick="finishExam()">
+              Selesai &amp; Hitung Skor Akhir
+            </button>
+            <button type="button" class="btn btn--secondary" id="btn-export-report" onclick="exportSummary()">
+              Unduh Ringkasan Hasil (.txt)
+            </button>
+            <button type="button" class="btn btn--danger-outline" id="btn-reset-all" onclick="resetAllAnswers(this)">
+              Reset Semua Jawaban
+            </button>
+            <div id="sidebar-feedback"></div>
+          </div>
+        </div>
+      </aside>
+    </main>
+
+    <footer class="footer-note">
+      <span>Sumber: Kisi-Kisi Penilaian Matematika Kelas VII SMPN 17 Surabaya Tahun Pelajaran 2026/2027 (Penyusun: Imam Safawi, S.Si; Penelaah: Anggit Dwi Kuncoro, S.Pd).</span>
+      <span>Aturan Skor: PG = 1 poin · PGK &amp; Benar/Salah = poin proporsional hingga 1 poin per soal.</span>
+    </footer>
+  </div>
+
+  <api-shim></api-shim>
+
+  <script>
+    const TOTAL_SECONDS = 120 * 60; // 7200 detik (120 menit)
+
+    const QUESTIONS = [
+      {
+        id: 1,
+        topic: `Bilangan bulat dan operasi hitungnya`,
+        level: `L1`,
+        type: `PG`,
+        typeLabel: `Pilihan Ganda`,
+        indicator: `Disajikan suhu tertentu di bawah nol, peserta didik dapat menentukan bilangan bulat yang menyatakannya.`,
+        stem: `<p>Sebuah ruang penyimpanan daging beku di toko swalayan diatur pada suhu \\(18^\\circ\\text{C}\\) di bawah nol. Bilangan bulat yang tepat untuk menyatakan suhu ruang penyimpanan tersebut adalah ….</p>`,
+        options: [
+          { key: `A`, text: `\\(18\\)` },
+          { key: `B`, text: `\\(-18\\)` },
+          { key: `C`, text: `\\(0\\)` },
+          { key: `D`, text: `\\(-81\\)` }
+        ],
+        answer: `B`,
+        explanation: `Suhu di atas \\(0^\\circ\\text{C}\\) dinyatakan dengan bilangan bulat positif, sedangkan suhu di bawah \\(0^\\circ\\text{C}\\) dinyatakan dengan bilangan bulat negatif. Karena suhu berada pada \\(18^\\circ\\text{C}\\) di bawah nol, penulisannya adalah <strong>\\(-18\\)</strong>.`
+      },
+      {
+        id: 2,
+        topic: `Bilangan bulat dan operasi hitungnya`,
+        level: `L2`,
+        type: `BS`,
+        typeLabel: `Benar/Salah`,
+        indicator: `Disajikan lift yang turun dari suatu lantai, peserta didik dapat menentukan operasi, posisi akhir, dan letak bilangan negatif pada garis bilangan.`,
+        stem: `<p>Sebuah gedung perkantoran memiliki lantai bawah tanah (basement) yang dinyatakan dengan bilangan negatif, lantai dasar sebagai lantai \\(0\\), dan lantai atas sebagai bilangan positif. Lift mula-mula berada di lantai \\(4\\), lalu turun \\(7\\) lantai.</p><p>Tentukan <strong>Benar</strong> atau <strong>Salah</strong> untuk setiap pernyataan berikut!</p>`,
+        diagram: `lift_numberline`,
+        statements: [
+          { text: `Operasi matematika yang menyatakan posisi akhir lift adalah \\(4 - 7\\).`, answer: true },
+          { text: `Posisi akhir lift berada di lantai \\(-3\\) (basement 3).`, answer: true },
+          { text: `Pada garis bilangan horizontal, letak posisi akhir lift berada di sebelah kanan angka \\(0\\).`, answer: false },
+          { text: `Jarak posisi akhir lift dari lantai dasar (\\(0\\)) adalah \\(3\\) lantai.`, answer: true }
+        ],
+        explanation: `Lift mula-mula di lantai \\(4\\), lalu turun \\(7\\) lantai, sehingga operasinya \\(4 - 7 = -3\\) (lantai basement 3). Pada garis bilangan horizontal, bilangan negatif \\(-3\\) terletak di <strong>sebelah kiri</strong> \\(0\\), bukan di sebelah kanan. Adapun jaraknya dari lantai \\(0\\) adalah \\(|{-3}| = 3\\) lantai.`
+      },
+      {
+        id: 3,
+        topic: `Bilangan bulat dan operasi hitungnya`,
+        level: `L1`,
+        type: `PGK`,
+        typeLabel: `Pilihan Ganda Kompleks`,
+        indicator: `Disajikan skor negatif dalam permainan, peserta didik dapat menentukan letak, perbandingan, lawan, dan nilai mutlak bilangan bulat negatif.`,
+        stem: `<p>Dalam sebuah kuis cerdas cermat matematika, Raka memperoleh skor \\(-15\\) dan Dito memperoleh skor \\(-8\\). Pilihlah semua pernyataan yang <strong>benar</strong> mengenai skor kedua peserta tersebut!</p>`,
+        options: [
+          { key: `A`, text: `Pada garis bilangan, skor Raka (\\(-15\\)) terletak di sebelah kiri skor Dito (\\(-8\\)).` },
+          { key: `B`, text: `Skor Raka lebih besar daripada skor Dito (\\(-15 > -8\\)).` },
+          { key: `C`, text: `Lawan dari bilangan skor Raka adalah \\(15\\).` },
+          { key: `D`, text: `Nilai mutlak dari skor Dito adalah \\(8\\).` }
+        ],
+        answer: [`A`, `C`, `D`],
+        explanation: `Pada garis bilangan, \\(-15\\) berada lebih ke kiri daripada \\(-8\\), sehingga \\(-15 < -8\\) (A benar, B salah). Lawan dari \\(-15\\) adalah \\(15\\) (C benar). Nilai mutlak menunjukkan jarak dari titik \\(0\\) yang selalu tak negatif, sehingga \\(|{-8}| = 8\\) (D benar).`
+      },
+      {
+        id: 4,
+        topic: `Bilangan bulat dan operasi hitungnya`,
+        level: `L2`,
+        type: `BS`,
+        typeLabel: `Benar/Salah`,
+        indicator: `Disajikan penurunan suhu, peserta didik dapat menentukan operasi dan suhu akhir menggunakan pengurangan bilangan bulat.`,
+        stem: `<p>Suhu udara di puncak Gunung Bromo pada sore hari tercatat \\(6^\\circ\\text{C}\\). Menjelang dini hari, suhu udara mengalami penurunan sebesar \\(9^\\circ\\text{C}\\). Tentukan <strong>Benar</strong> atau <strong>Salah</strong> untuk setiap pernyataan berikut!</p>`,
+        statements: [
+          { text: `Penurunan suhu sebesar \\(9^\\circ\\text{C}\\) dimodelkan dengan operasi pengurangan \\(6 - 9\\).`, answer: true },
+          { text: `Suhu udara pada dini hari menjadi \\(3^\\circ\\text{C}\\).`, answer: false },
+          { text: `Selisih antara suhu sore hari dan suhu dini hari adalah \\(9^\\circ\\text{C}\\).`, answer: true },
+          { text: `Jika pada pagi hari suhu naik \\(5^\\circ\\text{C}\\) dari suhu dini hari, suhunya menjadi \\(2^\\circ\\text{C}\\).`, answer: true }
+        ],
+        explanation: `Penurunan suhu dimodelkan sebagai pengurangan: \\(6 - 9 = -3^\\circ\\text{C}\\), sehingga pernyataan kedua (\\(3^\\circ\\text{C}\\)) salah. Selisih suhu adalah \\(6 - (-3) = 9^\\circ\\text{C}\\). Jika pagi hari naik \\(5^\\circ\\text{C}\\), maka \\(-3 + 5 = 2^\\circ\\text{C}\\).`
+      },
+      {
+        id: 5,
+        topic: `Bilangan bulat dan operasi hitungnya`,
+        level: `L2`,
+        type: `PG`,
+        typeLabel: `Pilihan Ganda`,
+        indicator: `Disajikan masalah kontekstual perkalian dan pengurangan, peserta didik dapat menentukan sisa pensil.`,
+        stem: `<p>Bu Guru membeli \\(6\\) kotak pensil untuk hadiah siswa. Setiap kotak berisi \\(12\\) batang pensil. Sebanyak \\(25\\) batang pensil dibagikan kepada siswa yang aktif di kelas. Sisa pensil yang masih dimiliki Bu Guru adalah ….</p>`,
+        options: [
+          { key: `A`, text: `\\(47\\) batang` },
+          { key: `B`, text: `\\(53\\) batang` },
+          { key: `C`, text: `\\(67\\) batang` },
+          { key: `D`, text: `\\(97\\) batang` }
+        ],
+        answer: `A`,
+        explanation: `Jumlah awal pensil adalah \\(6 \\times 12 = 72\\) batang. Setelah dibagikan \\(25\\) batang, sisa pensilnya adalah \\(72 - 25 = 47\\) batang.`
+      },
+      {
+        id: 6,
+        topic: `Bilangan bulat dan operasi hitungnya`,
+        level: `L3`,
+        type: `PGK`,
+        typeLabel: `Pilihan Ganda Kompleks`,
+        indicator: `Disajikan perhitungan campuran, peserta didik dapat menentukan bentuk perhitungan yang setara.`,
+        stem: `<p>Perhatikan perhitungan campuran berikut:</p><div class="math-display-box">\\(-12 + 4 \\times (-5) - (-8)\\)</div><p>Pilihlah semua bentuk perhitungan berikut yang memiliki hasil <strong>setara</strong> dengan perhitungan di atas!</p>`,
+        options: [
+          { key: `A`, text: `\\(-12 - 20 + 8\\)` },
+          { key: `B`, text: `\\((-12 + 4) \\times (-5) + 8\\)` },
+          { key: `C`, text: `\\(4 \\times (-5) - 12 + 8\\)` },
+          { key: `D`, text: `\\(-32 - (-8)\\)` }
+        ],
+        answer: [`A`, `C`, `D`],
+        explanation: `Kerjakan perkalian terlebih dahulu: \\(-12 + 4 \\times (-5) - (-8) = -12 + (-20) + 8 = -32 + 8 = -24\\).<br>• A: \\(-12 - 20 + 8 = -24\\) (setara)<br>• B: \\((-8) \\times (-5) + 8 = 40 + 8 = 48\\) (tidak setara)<br>• C: \\(-20 - 12 + 8 = -24\\) (setara)<br>• D: \\(-32 + 8 = -24\\) (setara)`
+      },
+      {
+        id: 7,
+        topic: `Bentuk aljabar`,
+        level: `L1`,
+        type: `PG`,
+        typeLabel: `Pilihan Ganda`,
+        indicator: `Disajikan bentuk aljabar dengan suku sejenis, peserta didik dapat menyederhanakannya.`,
+        stem: `<p>Bentuk sederhana dari \\(7a - 4b + 3a + 9b\\) adalah ….</p>`,
+        options: [
+          { key: `A`, text: `\\(10a + 5b\\)` },
+          { key: `B`, text: `\\(10a - 13b\\)` },
+          { key: `C`, text: `\\(4a + 5b\\)` },
+          { key: `D`, text: `\\(10a + 13b\\)` }
+        ],
+        answer: `A`,
+        explanation: `Kelompokkan suku-suku sejenis: \\((7a + 3a) + (-4b + 9b) = 10a + 5b\\).`
+      },
+      {
+        id: 8,
+        topic: `Bentuk aljabar`,
+        level: `L2`,
+        type: `PG`,
+        typeLabel: `Pilihan Ganda`,
+        indicator: `Disajikan situasi harga botol minum dan biaya tambahan, peserta didik dapat menentukan nilai bentuk aljabar dengan substitusi.`,
+        stem: `<p>Harga \\(1\\) botol minum adalah \\(p\\) rupiah. Jika seseorang membeli \\(3\\) botol minum dan dikenakan biaya kemasan sebesar Rp4.500, total biaya dinyatakan dengan bentuk aljabar \\(3p + 4.500\\). Jika harga \\(1\\) botol minum adalah \\(p = 25.000\\), total biaya yang harus dibayar adalah ….</p>`,
+        options: [
+          { key: `A`, text: `Rp70.500` },
+          { key: `B`, text: `Rp75.000` },
+          { key: `C`, text: `Rp79.500` },
+          { key: `D`, text: `Rp88.500` }
+        ],
+        answer: `C`,
+        explanation: `Substitusikan \\(p = 25.000\\) ke dalam bentuk aljabar: \\(3(25.000) + 4.500 = 75.000 + 4.500 = 79.500\\). Jadi total biayanya Rp79.500.`
+      },
+      {
+        id: 9,
+        topic: `Bentuk aljabar`,
+        level: `L2`,
+        type: `PG`,
+        typeLabel: `Pilihan Ganda`,
+        indicator: `Disajikan dua bentuk aljabar banyak tanaman, peserta didik dapat menentukan jumlahnya.`,
+        stem: `<p>Taman A di halaman sekolah memiliki sebanyak \\((4x + 7)\\) pot tanaman hias, sedangkan Taman B memiliki sebanyak \\((2x - 3)\\) pot tanaman hias. Jumlah seluruh pot tanaman hias di kedua taman tersebut adalah ….</p>`,
+        options: [
+          { key: `A`, text: `\\(6x + 10\\)` },
+          { key: `B`, text: `\\(6x + 4\\)` },
+          { key: `C`, text: `\\(2x + 4\\)` },
+          { key: `D`, text: `\\(2x + 10\\)` }
+        ],
+        answer: `B`,
+        explanation: `Jumlah pot tanaman \\(= (4x + 7) + (2x - 3) = (4x + 2x) + (7 - 3) = 6x + 4\\).`
+      },
+      {
+        id: 10,
+        topic: `Sifat operasi pada bentuk aljabar`,
+        level: `L2`,
+        type: `PG`,
+        typeLabel: `Pilihan Ganda`,
+        indicator: `Disajikan beberapa paket kartu, peserta didik dapat menggunakan sifat distributif untuk menentukan hasil perkalian bentuk aljabar.`,
+        stem: `<p>Panitia kegiatan sekolah menyiapkan \\(4\\) paket kartu belajar. Setiap paket berisi \\((3x + 5)\\) kartu soal. Dengan menggunakan sifat distributif, jumlah seluruh kartu soal yang disiapkan adalah ….</p>`,
+        options: [
+          { key: `A`, text: `\\(7x + 9\\)` },
+          { key: `B`, text: `\\(12x + 5\\)` },
+          { key: `C`, text: `\\(12x + 20\\)` },
+          { key: `D`, text: `\\(12x + 9\\)` }
+        ],
+        answer: `C`,
+        explanation: `Gunakan sifat distributif perkalian terhadap penjumlahan: \\(4(3x + 5) = (4 \\times 3x) + (4 \\times 5) = 12x + 20\\).`
+      },
+      {
+        id: 11,
+        topic: `Bentuk aljabar`,
+        level: `L2`,
+        type: `BS`,
+        typeLabel: `Benar/Salah`,
+        indicator: `Disajikan nilai variabel pada permainan koin, peserta didik dapat menentukan nilai bentuk aljabar melalui substitusi.`,
+        stem: `<p>Dalam sebuah permainan koin, koin emas bernilai \\(m\\) poin dan koin perak bernilai \\(n\\) poin. Total skor pemain dirumuskan dengan bentuk aljabar \\(5m - 2n + 10\\). Diketahui nilai \\(m = 8\\) dan \\(n = 3\\). Tentukan <strong>Benar</strong> atau <strong>Salah</strong> untuk setiap pernyataan berikut!</p>`,
+        statements: [
+          { text: `Nilai dari suku \\(5m\\) adalah \\(40\\).`, answer: true },
+          { text: `Nilai dari \\(-2n\\) adalah \\(6\\).`, answer: false },
+          { text: `Total skor pemain tersebut adalah \\(44\\).`, answer: true },
+          { text: `Jika nilai \\(n\\) bertambah menjadi \\(5\\) (dengan \\(m\\) tetap), total skornya menjadi \\(40\\).`, answer: true }
+        ],
+        explanation: `Dengan substitusi \\(m = 8\\) dan \\(n = 3\\): \\(5m = 5(8) = 40\\) dan \\(-2n = -2(3) = -6\\) (bukan \\(6\\)). Total skor \\(= 40 - 6 + 10 = 44\\). Jika \\(n = 5\\), total skornya menjadi \\(40 - 2(5) + 10 = 40\\).`
+      },
+      {
+        id: 12,
+        topic: `Bentuk aljabar`,
+        level: `L3`,
+        type: `PGK`,
+        typeLabel: `Pilihan Ganda Kompleks`,
+        indicator: `Disajikan bentuk aljabar, peserta didik dapat menentukan bentuk-bentuk yang setara.`,
+        stem: `<p>Diketahui bentuk aljabar \\(6(2x - 3) + 4x\\). Pilihlah semua bentuk aljabar berikut yang <strong>setara</strong> (ekuivalen) dengan bentuk aljabar tersebut!</p>`,
+        options: [
+          { key: `A`, text: `\\(16x - 18\\)` },
+          { key: `B`, text: `\\(2(8x - 9)\\)` },
+          { key: `C`, text: `\\(16x - 3\\)` },
+          { key: `D`, text: `\\(8(2x - 2) - 2\\)` }
+        ],
+        answer: [`A`, `B`, `D`],
+        explanation: `Jabarkan terlebih dahulu: \\(6(2x - 3) + 4x = 12x - 18 + 4x = 16x - 18\\).<br>• A: \\(16x - 18\\) (setara)<br>• B: \\(2(8x - 9) = 16x - 18\\) (setara)<br>• C: \\(16x - 3\\) (tidak setara)<br>• D: \\(8(2x - 2) - 2 = 16x - 16 - 2 = 16x - 18\\) (setara)`
+      },
+      {
+        id: 13,
+        topic: `Sifat operasi pada bentuk aljabar`,
+        level: `L2`,
+        type: `PG`,
+        typeLabel: `Pilihan Ganda`,
+        indicator: `Disajikan pembagian stiker ke dalam paket, peserta didik dapat menentukan hasil bagi bentuk aljabar oleh bilangan.`,
+        stem: `<p>Sebanyak \\((18x + 24)\\) stiker akan dibagikan secara merata ke dalam \\(6\\) paket hadiah. Banyak stiker pada setiap paket hadiah adalah ….</p>`,
+        options: [
+          { key: `A`, text: `\\(3x + 24\\)` },
+          { key: `B`, text: `\\(3x + 4\\)` },
+          { key: `C`, text: `\\(12x + 18\\)` },
+          { key: `D`, text: `\\(3x + 6\\)` }
+        ],
+        answer: `B`,
+        explanation: `Setiap suku pada pembilang dibagi dengan \\(6\\): \\(\\frac{18x + 24}{6} = \\frac{18x}{6} + \\frac{24}{6} = 3x + 4\\).`
+      },
+      {
+        id: 14,
+        topic: `Sifat operasi pada bentuk aljabar`,
+        level: `L1`,
+        type: `PG`,
+        typeLabel: `Pilihan Ganda`,
+        indicator: `Disajikan pembagian gelas ke dalam kardus, peserta didik dapat menentukan hasil bagi bentuk aljabar sederhana.`,
+        stem: `<p>Sebanyak \\(20y\\) gelas plastik dikemas ke dalam \\(5\\) kardus dengan isi yang sama banyak. Banyak gelas dalam setiap kardus adalah ….</p>`,
+        options: [
+          { key: `A`, text: `\\(4y\\)` },
+          { key: `B`, text: `\\(5y\\)` },
+          { key: `C`, text: `\\(15y\\)` },
+          { key: `D`, text: `\\(25y\\)` }
+        ],
+        answer: `A`,
+        explanation: `Bagi koefisien dengan bilangan pembagi: \\(20y \\div 5 = (20 \\div 5)y = 4y\\).`
+      },
+      {
+        id: 15,
+        topic: `Persamaan linear`,
+        level: `L2`,
+        type: `PGK`,
+        typeLabel: `Pilihan Ganda Kompleks`,
+        indicator: `Disajikan uang kas kelas, peserta didik dapat menyusun persamaan dan menentukan nilai uang siswa.`,
+        stem: `<p>Uang kas kelas VII-A saat ini berjumlah Rp145.000. Jumlah tersebut berasal dari iuran \\(25\\) siswa yang masing-masing membayar sebesar \\(x\\) rupiah, ditambah sisa kas bulan lalu sebesar Rp20.000. Pilihlah semua pernyataan yang <strong>benar</strong>!</p>`,
+        options: [
+          { key: `A`, text: `Persamaan yang sesuai adalah \\(25x + 20.000 = 145.000\\).` },
+          { key: `B`, text: `Persamaan yang sesuai adalah \\(20.000x + 25 = 145.000\\).` },
+          { key: `C`, text: `Besar iuran setiap siswa (\\(x\\)) adalah Rp5.000.` },
+          { key: `D`, text: `Total iuran dari \\(25\\) siswa saja adalah Rp125.000.` }
+        ],
+        answer: [`A`, `C`, `D`],
+        explanation: `Model persamaannya adalah \\(25x + 20.000 = 145.000\\). Kurangi kedua ruas dengan \\(20.000\\) sehingga diperoleh \\(25x = 125.000\\) (total iuran \\(25\\) siswa adalah Rp125.000). Bagi kedua ruas dengan \\(25\\), maka \\(x = 5.000\\).`
+      },
+      {
+        id: 16,
+        topic: `Persamaan linear`,
+        level: `L1`,
+        type: `PG`,
+        typeLabel: `Pilihan Ganda`,
+        indicator: `Disajikan tebak angka, peserta didik dapat menyelesaikan persamaan bentuk x + p = q.`,
+        stem: `<p>Dalam permainan tebak angka, Dini memikirkan sebuah bilangan \\(x\\). Jika bilangan tersebut ditambah \\(14\\), hasilnya adalah \\(31\\). Nilai \\(x\\) yang memenuhi adalah ….</p>`,
+        options: [
+          { key: `A`, text: `\\(15\\)` },
+          { key: `B`, text: `\\(17\\)` },
+          { key: `C`, text: `\\(27\\)` },
+          { key: `D`, text: `\\(45\\)` }
+        ],
+        answer: `B`,
+        explanation: `Persamaan yang terbentuk adalah \\(x + 14 = 31\\). Kurangi kedua ruas dengan \\(14\\): \\(x = 31 - 14 = 17\\).`
+      },
+      {
+        id: 17,
+        topic: `Persamaan linear`,
+        level: `L1`,
+        type: `PG`,
+        typeLabel: `Pilihan Ganda`,
+        indicator: `Disajikan susunan barang pada rak, peserta didik dapat menyelesaikan persamaan bentuk ax = b.`,
+        stem: `<p>Di perpustakaan sekolah terdapat \\(4\\) rak buku yang masing-masing memuat \\(x\\) buku dengan jumlah sama rata. Jika seluruh buku pada keempat rak tersebut berjumlah \\(96\\) buku, banyak buku di setiap rak adalah ….</p>`,
+        options: [
+          { key: `A`, text: `\\(22\\) buku` },
+          { key: `B`, text: `\\(24\\) buku` },
+          { key: `C`, text: `\\(26\\) buku` },
+          { key: `D`, text: `\\(92\\) buku` }
+        ],
+        answer: `B`,
+        explanation: `Persamaannya adalah \\(4x = 96\\). Bagi kedua ruas dengan \\(4\\): \\(x = \\frac{96}{4} = 24\\) buku.`
+      },
+      {
+        id: 18,
+        topic: `Persamaan linear`,
+        level: `L3`,
+        type: `PGK`,
+        typeLabel: `Pilihan Ganda Kompleks`,
+        indicator: `Disajikan persamaan ax + b = c, peserta didik dapat menentukan langkah penyelesaian dan nilai x.`,
+        stem: `<p>Perhatikan persamaan linear satu variabel berikut:</p><div class="math-display-box">\\(5x - 8 = 27\\)</div><p>Pilihlah semua pernyataan mengenai langkah penyelesaian dan nilai \\(x\\) yang <strong>benar</strong>!</p>`,
+        options: [
+          { key: `A`, text: `Langkah pertama yang tepat adalah menambah kedua ruas dengan \\(8\\) sehingga diperoleh \\(5x = 35\\).` },
+          { key: `B`, text: `Langkah pertama yang tepat adalah mengurangi kedua ruas dengan \\(8\\) sehingga diperoleh \\(5x = 19\\).` },
+          { key: `C`, text: `Setelah diperoleh \\(5x = 35\\), kedua ruas dibagi \\(5\\).` },
+          { key: `D`, text: `Nilai \\(x\\) yang memenuhi persamaan tersebut adalah \\(x = 7\\).` }
+        ],
+        answer: [`A`, `C`, `D`],
+        explanation: `Untuk mengisolasi \\(5x\\), tambahkan kedua ruas dengan \\(8\\): \\(5x - 8 + 8 = 27 + 8 \\implies 5x = 35\\). Selanjutnya bagi kedua ruas dengan \\(5\\) sehingga diperoleh \\(x = \\frac{35}{5} = 7\\).`
+      },
+      {
+        id: 19,
+        topic: `Persamaan linear`,
+        level: `L2`,
+        type: `PG`,
+        typeLabel: `Pilihan Ganda`,
+        indicator: `Disajikan biaya parkir, peserta didik dapat menyusun dan menyelesaikan persamaan bentuk ax + b = c.`,
+        stem: `<p>Tarif parkir mobil di sebuah pusat perbelanjaan adalah Rp5.000 untuk satu jam pertama dan Rp3.000 untuk setiap jam berikutnya. Pak Budi membayar biaya parkir sebesar Rp17.000. Jika \\(x\\) menyatakan banyak jam berikutnya setelah jam pertama, nilai \\(x\\) yang memenuhi adalah ….</p>`,
+        options: [
+          { key: `A`, text: `\\(3\\) jam` },
+          { key: `B`, text: `\\(4\\) jam` },
+          { key: `C`, text: `\\(5\\) jam` },
+          { key: `D`, text: `\\(6\\) jam` }
+        ],
+        answer: `B`,
+        explanation: `Persamaannya adalah \\(3.000x + 5.000 = 17.000\\). Kurangi kedua ruas dengan \\(5.000\\): \\(3.000x = 12.000\\). Bagi dengan \\(3.000\\): \\(x = 4\\) jam berikutnya. (Total waktu parkirnya \\(1 + 4 = 5\\) jam, sedangkan nilai \\(x\\) yang ditanyakan adalah \\(4\\) jam).`
+      },
+      {
+        id: 20,
+        topic: `Bentuk aljabar`,
+        level: `L1`,
+        type: `PG`,
+        typeLabel: `Pilihan Ganda`,
+        indicator: `Disajikan situasi perkalian dan penjumlahan suatu bilangan, peserta didik dapat menentukan bentuk aljabar yang sederhana.`,
+        stem: `<p>Suatu bilangan dinyatakan dengan huruf \\(n\\). Bilangan tersebut dikalikan dengan \\(6\\), kemudian hasilnya ditambah dengan \\(11\\). Bentuk aljabar yang tepat untuk menyatakan hasil tersebut adalah ….</p>`,
+        options: [
+          { key: `A`, text: `\\(6(n + 11)\\)` },
+          { key: `B`, text: `\\(6n + 11\\)` },
+          { key: `C`, text: `\\(11n + 6\\)` },
+          { key: `D`, text: `\\(n + 17\\)` }
+        ],
+        answer: `B`,
+        explanation: `Bilangan \\(n\\) dikalikan \\(6\\) menghasilkan \\(6n\\), kemudian ditambah \\(11\\) menjadi \\(6n + 11\\).`
+      },
+      {
+        id: 21,
+        topic: `Bentuk aljabar`,
+        level: `L3`,
+        type: `PG`,
+        typeLabel: `Pilihan Ganda`,
+        indicator: `Disajikan beberapa kelompok kambing dengan penambahan, peserta didik dapat menyederhanakan bentuk aljabar yang melibatkan perkalian dan penjumlahan.`,
+        stem: `<p>Seorang peternak memiliki \\(3\\) kandang yang masing-masing berisi \\((2k + 4)\\) ekor kambing, serta \\(2\\) kandang lain yang masing-masing berisi \\((k + 5)\\) ekor kambing. Jika peternak tersebut membeli lagi \\(3\\) ekor kambing, bentuk aljabar paling sederhana untuk menyatakan jumlah seluruh kambing adalah ….</p>`,
+        options: [
+          { key: `A`, text: `\\(8k + 22\\)` },
+          { key: `B`, text: `\\(8k + 25\\)` },
+          { key: `C`, text: `\\(7k + 25\\)` },
+          { key: `D`, text: `\\(6k + 25\\)` }
+        ],
+        answer: `B`,
+        explanation: `Total kambing \\(= 3(2k + 4) + 2(k + 5) + 3 = 6k + 12 + 2k + 10 + 3 = (6k + 2k) + (12 + 10 + 3) = 8k + 25\\).`
+      },
+      {
+        id: 22,
+        topic: `Bentuk aljabar`,
+        level: `L2`,
+        type: `PG`,
+        typeLabel: `Pilihan Ganda`,
+        indicator: `Disajikan situasi pemakaian air, peserta didik dapat menentukan hasil pengurangan dua bentuk aljabar.`,
+        stem: `<p>Sebuah tandon mula-mula berisi air sebanyak \\((9a + 15)\\) liter. Pada pagi hari, air digunakan untuk menyiram tanaman sebanyak \\((4a - 5)\\) liter. Sisa air di dalam tandon tersebut adalah ….</p>`,
+        options: [
+          { key: `A`, text: `\\((5a + 10)\\) liter` },
+          { key: `B`, text: `\\((5a + 20)\\) liter` },
+          { key: `C`, text: `\\((13a + 10)\\) liter` },
+          { key: `D`, text: `\\((5a - 20)\\) liter` }
+        ],
+        answer: `B`,
+        explanation: `Perhatikan tanda negatif di depan tanda kurung: \\((9a + 15) - (4a - 5) = 9a + 15 - 4a + 5 = (9a - 4a) + (15 + 5) = 5a + 20\\) liter.`
+      },
+      {
+        id: 23,
+        topic: `Persamaan linear`,
+        level: `L2`,
+        type: `PGK`,
+        typeLabel: `Pilihan Ganda Kompleks`,
+        indicator: `Disajikan penambahan buku dari perpustakaan, peserta didik dapat menyusun persamaan dan menentukan nilai mula-mula.`,
+        stem: `<p>Di pojok baca kelas terdapat sejumlah \\(b\\) buku cerita. Pada awal semester, perpustakaan sekolah menambahkan \\(18\\) buku cerita lagi sehingga jumlah seluruh buku di pojok baca menjadi \\(52\\) buku. Pilihlah semua pernyataan yang <strong>benar</strong>!</p>`,
+        options: [
+          { key: `A`, text: `Persamaan yang menyatakan kondisi tersebut adalah \\(b + 18 = 52\\).` },
+          { key: `B`, text: `Persamaan yang menyatakan kondisi tersebut adalah \\(b - 18 = 52\\).` },
+          { key: `C`, text: `Banyak buku cerita mula-mula di pojok baca adalah \\(34\\) buku.` },
+          { key: `D`, text: `Jika ditambahkan lagi \\(6\\) buku, jumlah buku menjadi \\(58\\) buku.` }
+        ],
+        answer: [`A`, `C`, `D`],
+        explanation: `Penambahan \\(18\\) buku dari jumlah awal \\(b\\) menghasilkan persamaan \\(b + 18 = 52\\). Penyelesaiannya: \\(b = 52 - 18 = 34\\) buku. Jika ditambahkan lagi \\(6\\) buku dari \\(52\\) buku, totalnya menjadi \\(52 + 6 = 58\\) buku.`
+      },
+      {
+        id: 24,
+        topic: `Persamaan linear`,
+        level: `L2`,
+        type: `PG`,
+        typeLabel: `Pilihan Ganda`,
+        indicator: `Disajikan panjang persegi panjang dalam bentuk aljabar, peserta didik dapat menentukan nilai x.`,
+        stem: `<p>Sebuah papan tulis berbentuk persegi panjang memiliki panjang \\((3x + 2)\\text{ cm}\\) dan lebar \\(10\\text{ cm}\\). Jika keliling papan tulis tersebut adalah \\(60\\text{ cm}\\), nilai \\(x\\) adalah ….</p>`,
+        diagram: `rectangle_board`,
+        options: [
+          { key: `A`, text: `\\(4\\)` },
+          { key: `B`, text: `\\(6\\)` },
+          { key: `C`, text: `\\(8\\)` },
+          { key: `D`, text: `\\(10\\)` }
+        ],
+        answer: `B`,
+        explanation: `Rumus keliling persegi panjang: \\(K = 2(p + l)\\). Substitusikan nilai yang diketahui: \\(2((3x + 2) + 10) = 60 \\implies 2(3x + 12) = 60 \\implies 3x + 12 = 30 \\implies 3x = 18 \\implies x = 6\\).`
+      },
+      {
+        id: 25,
+        topic: `Persamaan linear`,
+        level: `L3`,
+        type: `PG`,
+        typeLabel: `Pilihan Ganda`,
+        indicator: `Disajikan persamaan dengan tanda kurung, peserta didik dapat menentukan penyelesaiannya.`,
+        stem: `<p>Nilai \\(x\\) yang memenuhi persamaan \\(3(2x - 4) = 2(x + 8)\\) adalah ….</p>`,
+        options: [
+          { key: `A`, text: `\\(4\\)` },
+          { key: `B`, text: `\\(5\\)` },
+          { key: `C`, text: `\\(7\\)` },
+          { key: `D`, text: `\\(14\\)` }
+        ],
+        answer: `C`,
+        explanation: `Jabarkan kedua ruas dengan sifat distributif: \\(6x - 12 = 2x + 16\\). Kurangi kedua ruas dengan \\(2x\\) dan tambahkan \\(12\\): \\(6x - 2x = 16 + 12 \\implies 4x = 28 \\implies x = 7\\).`
+      },
+      {
+        id: 26,
+        topic: `Persamaan linear`,
+        level: `L2`,
+        type: `PG`,
+        typeLabel: `Pilihan Ganda`,
+        indicator: `Disajikan saldo kartu transportasi, peserta didik dapat menyusun dan menyelesaikan persamaan.`,
+        stem: `<p>Saldo kartu transportasi Suroboyo Bus milik Andi mula-mula sebesar Rp45.000. Setelah digunakan untuk \\(n\\) kali perjalanan dengan tarif Rp5.000 per perjalanan, sisa saldo kartu Andi menjadi Rp15.000. Banyak perjalanan (\\(n\\)) yang telah dilakukan Andi adalah ….</p>`,
+        options: [
+          { key: `A`, text: `\\(5\\) kali` },
+          { key: `B`, text: `\\(6\\) kali` },
+          { key: `C`, text: `\\(7\\) kali` },
+          { key: `D`, text: `\\(9\\) kali` }
+        ],
+        answer: `B`,
+        explanation: `Model persamaan: \\(45.000 - 5.000n = 15.000\\). Pindahkan atau kurangkan sehingga \\(5.000n = 45.000 - 15.000 = 30.000\\). Maka \\(n = \\frac{30.000}{5.000} = 6\\) kali perjalanan.`
+      },
+      {
+        id: 27,
+        topic: `Persamaan linear`,
+        level: `L3`,
+        type: `PGK`,
+        typeLabel: `Pilihan Ganda Kompleks`,
+        indicator: `Disajikan skor dan bonus tim, peserta didik dapat menentukan langkah penyelesaian dan nilai variabel.`,
+        stem: `<p>Dalam turnamen sains, Tim Garuda mengumpulkan poin dari \\(4\\) babak dengan rata-rata \\(p\\) poin per babak, ditambah bonus ketepatan waktu sebesar \\(12\\) poin sehingga total skor akhir tim adalah \\(60\\) poin. Pilihlah semua pernyataan yang <strong>benar</strong> mengenai persamaan dan penyelesaiannya!</p>`,
+        options: [
+          { key: `A`, text: `Persamaan yang memodelkan total skor Tim Garuda adalah \\(4p + 12 = 60\\).` },
+          { key: `B`, text: `Untuk menghilangkan \\(+12\\) di ruas kiri, kedua ruas dikurangi \\(12\\) sehingga didapat \\(4p = 48\\).` },
+          { key: `C`, text: `Nilai \\(p\\) yang memenuhi adalah \\(p = 15\\).` },
+          { key: `D`, text: `Nilai \\(p\\) yang memenuhi adalah \\(p = 12\\).` }
+        ],
+        answer: [`A`, `B`, `D`],
+        explanation: `Total skor dimodelkan sebagai \\(4p + 12 = 60\\). Kurangi kedua ruas dengan \\(12\\) sehingga diperoleh \\(4p = 48\\). Bagi kedua ruas dengan \\(4\\) sehingga \\(p = 12\\).`
+      },
+      {
+        id: 28,
+        topic: `Persamaan linear`,
+        level: `L2`,
+        type: `PG`,
+        typeLabel: `Pilihan Ganda`,
+        indicator: `Disajikan kardus berisi barang sama dan barang tambahan, peserta didik dapat menyusun dan menyelesaikan persamaan.`,
+        stem: `<p>Seorang petugas koperasi sekolah menata \\(5\\) kardus berisi buku tulis dalam jumlah sama banyak (\\(x\\) buku per kardus) ditambah \\(8\\) buku tulis eceran di luar kardus. Jika seluruh buku tulis berjumlah \\(108\\) buah, banyak buku tulis di dalam setiap kardus adalah ….</p>`,
+        options: [
+          { key: `A`, text: `\\(18\\) buku` },
+          { key: `B`, text: `\\(20\\) buku` },
+          { key: `C`, text: `\\(22\\) buku` },
+          { key: `D`, text: `\\(24\\) buku` }
+        ],
+        answer: `B`,
+        explanation: `Persamaan: \\(5x + 8 = 108\\). Kurangi kedua ruas dengan \\(8\\): \\(5x = 100\\). Bagi kedua ruas dengan \\(5\\): \\(x = 20\\) buku per kardus.`
+      },
+      {
+        id: 29,
+        topic: `Persamaan linear`,
+        level: `L2`,
+        type: `PG`,
+        typeLabel: `Pilihan Ganda`,
+        indicator: `Disajikan skor permainan koin, peserta didik dapat menyusun dan menyelesaikan persamaan.`,
+        stem: `<p>Pada akhir permainan, Lina mendapatkan poin dari \\(6\\) koin bernilai \\(k\\) poin per koin, namun dikurangi penalti \\(9\\) poin sehingga skor akhirnya adalah \\(39\\) poin. Nilai satu koin (\\(k\\)) dalam permainan tersebut adalah ….</p>`,
+        options: [
+          { key: `A`, text: `\\(5\\) poin` },
+          { key: `B`, text: `\\(6\\) poin` },
+          { key: `C`, text: `\\(8\\) poin` },
+          { key: `D`, text: `\\(9\\) poin` }
+        ],
+        answer: `C`,
+        explanation: `Model persamaan: \\(6k - 9 = 39\\). Tambahkan kedua ruas dengan \\(9\\): \\(6k = 48\\). Bagi kedua ruas dengan \\(6\\): \\(k = 8\\) poin.`
+      },
+      {
+        id: 30,
+        topic: `Sifat operasi pada bentuk aljabar`,
+        level: `L1`,
+        type: `PG`,
+        typeLabel: `Pilihan Ganda`,
+        indicator: `Disajikan pola ubin berpangkat, peserta didik dapat menggunakan aturan perkalian bilangan berpangkat.`,
+        stem: `<p>Sebuah lantai aula ditata membentuk pola persegi dengan jumlah ubin pada baris pertama sebanyak \\(a^3\\) ubin. Jika pola tersebut diperluas sebanyak \\(a^4\\) kali lipat dari jumlah ubin baris pertama, bentuk sederhana dari \\(a^3 \\times a^4\\) adalah ….</p>`,
+        options: [
+          { key: `A`, text: `\\(a^7\\)` },
+          { key: `B`, text: `\\(a^{12}\\)` },
+          { key: `C`, text: `\\(2a^7\\)` },
+          { key: `D`, text: `\\(a^1\\)` }
+        ],
+        answer: `A`,
+        explanation: `Berdasarkan aturan perkalian bilangan berpangkat dengan basis sama (\\(a^m \\times a^n = a^{m+n}\\)), maka \\(a^3 \\times a^4 = a^{3+4} = a^7\\).`
+      },
+      {
+        id: 31,
+        topic: `Bentuk aljabar`,
+        level: `L1`,
+        type: `BS`,
+        typeLabel: `Benar/Salah`,
+        indicator: `Disajikan penjumlahan 3x dan 2x, peserta didik dapat mengidentifikasi suku sejenis dan hasil penjumlahannya.`,
+        stem: `<p>Perhatikan bentuk aljabar \\(3x + 2x\\). Tentukan <strong>Benar</strong> atau <strong>Salah</strong> untuk setiap pernyataan berikut!</p>`,
+        statements: [
+          { text: `Suku \\(3x\\) dan \\(2x\\) merupakan suku sejenis karena memiliki variabel dan pangkat variabel yang sama.`, answer: true },
+          { text: `Koefisien dari suku \\(3x\\) adalah \\(3\\) dan koefisien dari \\(2x\\) adalah \\(2\\).`, answer: true },
+          { text: `Hasil penjumlahan \\(3x + 2x\\) adalah \\(5x^2\\).`, answer: false },
+          { text: `Bentuk \\(3x + 2x\\) dapat disederhanakan menjadi \\((3 + 2)x = 5x\\).`, answer: true }
+        ],
+        explanation: `Suku \\(3x\\) dan \\(2x\\) merupakan suku sejenis dengan variabel \\(x\\) berpangkat \\(1\\). Saat menjumlahkan suku sejenis, cukup menjumlahkan koefisiennya tanpa mengubah pangkat variabel: \\(3x + 2x = (3 + 2)x = 5x\\) (bukan \\(5x^2\\)).`
+      },
+      {
+        id: 32,
+        topic: `Bentuk aljabar`,
+        level: `L2`,
+        type: `PG`,
+        typeLabel: `Pilihan Ganda`,
+        indicator: `Disajikan harga buku dan pensil, peserta didik dapat menyatakan harga belanjaan dalam bentuk aljabar.`,
+        stem: `<p>Di koperasi sekolah, harga \\(1\\) buah buku tulis dinyatakan dengan \\(x\\) rupiah dan harga \\(1\\) buah pensil dinyatakan dengan \\(y\\) rupiah. Jika Rani membeli \\(4\\) buku tulis dan \\(3\\) pensil, bentuk aljabar yang menyatakan total harga belanjaan Rani adalah ….</p>`,
+        options: [
+          { key: `A`, text: `\\(7xy\\)` },
+          { key: `B`, text: `\\(4x + 3y\\)` },
+          { key: `C`, text: `\\(3x + 4y\\)` },
+          { key: `D`, text: `\\(4x - 3y\\)` }
+        ],
+        answer: `B`,
+        explanation: `Harga \\(4\\) buku tulis adalah \\(4x\\) rupiah dan harga \\(3\\) pensil adalah \\(3y\\) rupiah, sehingga total harga belanjaannya adalah \\(4x + 3y\\).`
+      },
+      {
+        id: 33,
+        topic: `Sifat operasi pada bentuk aljabar`,
+        level: `L2`,
+        type: `PG`,
+        typeLabel: `Pilihan Ganda`,
+        indicator: `Disajikan pengemasan paket, peserta didik dapat menggunakan sifat distributif untuk menentukan jumlah barang.`,
+        stem: `<p>Sebuah toko alat tulis mengemas \\(7\\) paket peralatan sekolah. Setiap paket berisi \\(2p\\) penghapus dan \\(5\\) rautan. Dengan menggunakan sifat distributif, bentuk aljabar yang menyatakan jumlah seluruh barang dalam \\(7\\) paket tersebut adalah ….</p>`,
+        options: [
+          { key: `A`, text: `\\(14p + 5\\)` },
+          { key: `B`, text: `\\(9p + 12\\)` },
+          { key: `C`, text: `\\(14p + 35\\)` },
+          { key: `D`, text: `\\(7p + 35\\)` }
+        ],
+        answer: `C`,
+        explanation: `Gunakan sifat distributif: \\(7(2p + 5) = (7 \\times 2p) + (7 \\times 5) = 14p + 35\\).`
+      },
+      {
+        id: 34,
+        topic: `Pertidaksamaan linear satu variabel`,
+        level: `L2`,
+        type: `PG`,
+        typeLabel: `Pilihan Ganda`,
+        indicator: `Disajikan syarat usia minimal peserta lomba, peserta didik dapat menentukan pertidaksamaan yang sesuai.`,
+        stem: `<p>Untuk mengikuti lomba olimpiade sains tingkat SMP, usia peserta (\\(u\\)) disyaratkan <strong>minimal</strong> \\(12\\) tahun. Model pertidaksamaan linear satu variabel yang tepat untuk menyatakan syarat usia tersebut adalah ….</p>`,
+        options: [
+          { key: `A`, text: `\\(u < 12\\)` },
+          { key: `B`, text: `\\(u \\le 12\\)` },
+          { key: `C`, text: `\\(u > 12\\)` },
+          { key: `D`, text: `\\(u \\ge 12\\)` }
+        ],
+        answer: `D`,
+        explanation: `Syarat "minimal \\(12\\) tahun" berarti usia peserta harus \\(12\\) tahun atau lebih dari \\(12\\) tahun, yang dilambangkan dengan tanda pertidaksamaan lebih dari atau sama dengan (\\(\\ge\\)): \\(u \\ge 12\\).`
+      },
+      {
+        id: 35,
+        topic: `Persamaan linear`,
+        level: `L2`,
+        type: `PG`,
+        typeLabel: `Pilihan Ganda`,
+        indicator: `Disajikan hubungan umur ayah dan anak, peserta didik dapat menyusun persamaan linear satu variabel.`,
+        stem: `<p>Umur ayah saat ini adalah \\(3\\) kali umur anaknya ditambah \\(4\\) tahun. Jika umur anak dimisalkan sebagai \\(a\\) tahun dan jumlah umur ayah serta anak saat ini adalah \\(52\\) tahun, persamaan linear satu variabel yang tepat untuk menyatakan hubungan tersebut adalah ….</p>`,
+        options: [
+          { key: `A`, text: `\\(3a + 4 = 52\\)` },
+          { key: `B`, text: `\\((3a + 4) + a = 52\\)` },
+          { key: `C`, text: `\\(3(a + 4) + a = 52\\)` },
+          { key: `D`, text: `\\(3a - 4 + a = 52\\)` }
+        ],
+        answer: `B`,
+        explanation: `Umur anak \\(= a\\), sedangkan umur ayah \\(= 3a + 4\\). Karena jumlah umur ayah dan anak adalah \\(52\\) tahun, maka model persamaannya adalah \\((3a + 4) + a = 52\\).`
+      }
+    ];
+
+    // App State
+    let appState = {
+      currentQuestionId: 1,
+      viewMode: 'single',
+      topicFilter: 'ALL',
+      reviewFilter: 'ALL',
+      answers: {},
+      checked: {},
+      flagged: {},
+      remainingSeconds: TOTAL_SECONDS,
+      timerRunning: true,
+      examSubmitted: false
+    };
+
+    let timerIntervalId = null;
+
+    function getDiagramSvg(kind) {
+      if (kind === 'lift_numberline') {
+        return `<div class="diagram-box" aria-hidden="true">
+          <svg width="460" height="106" viewBox="0 0 460 106" xmlns="http://www.w3.org/2000/svg">
+            <line x1="28" y1="62" x2="432" y2="62" stroke="var(--outline)" stroke-width="2" />
+            <polygon points="22,62 30,57 30,67" fill="var(--outline)" />
+            <polygon points="438,62 430,57 430,67" fill="var(--outline)" />
+            <g font-family="Geist Mono, monospace" font-size="11" fill="var(--on-surface)" text-anchor="middle">
+              <line x1="55" y1="56" x2="55" y2="68" stroke="var(--outline)" stroke-width="1.5" /><text x="55" y="84">-4</text>
+              <line x1="94" y1="56" x2="94" y2="68" stroke="var(--error)" stroke-width="2" /><text x="94" y="84" fill="var(--error)" font-weight="700">-3</text>
+              <line x1="133" y1="56" x2="133" y2="68" stroke="var(--outline)" stroke-width="1.5" /><text x="133" y="84">-2</text>
+              <line x1="172" y1="56" x2="172" y2="68" stroke="var(--outline)" stroke-width="1.5" /><text x="172" y="84">-1</text>
+              <line x1="211" y1="54" x2="211" y2="70" stroke="var(--primary)" stroke-width="2.5" /><text x="211" y="84" font-weight="700">0</text>
+              <line x1="250" y1="56" x2="250" y2="68" stroke="var(--outline)" stroke-width="1.5" /><text x="250" y="84">1</text>
+              <line x1="289" y1="56" x2="289" y2="68" stroke="var(--outline)" stroke-width="1.5" /><text x="289" y="84">2</text>
+              <line x1="328" y1="56" x2="328" y2="68" stroke="var(--outline)" stroke-width="1.5" /><text x="328" y="84">3</text>
+              <line x1="367" y1="56" x2="367" y2="68" stroke="var(--secondary)" stroke-width="2" /><text x="367" y="84" fill="var(--secondary)" font-weight="700">4</text>
+              <line x1="406" y1="56" x2="406" y2="68" stroke="var(--outline)" stroke-width="1.5" /><text x="406" y="84">5</text>
+            </g>
+            <path d="M 367 48 C 330 16, 130 16, 98 46" fill="none" stroke="var(--secondary)" stroke-width="2" stroke-dasharray="4 3" />
+            <polygon points="94,50 97,41 104,46" fill="var(--secondary)" />
+            <text x="230" y="20" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="11" font-weight="600" fill="var(--secondary)">Mula-mula lantai 4, turun 7 satuan</text>
+          </svg>
+        </div>`;
+      }
+      if (kind === 'rectangle_board') {
+        return `<div class="diagram-box" aria-hidden="true">
+          <svg width="340" height="148" viewBox="0 0 340 148" xmlns="http://www.w3.org/2000/svg">
+            <rect x="44" y="34" width="212" height="84" fill="var(--surface-container)" stroke="var(--secondary)" stroke-width="2.5" rx="2" />
+            <text x="150" y="24" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="600" fill="var(--on-surface)">Panjang = (3x + 2) cm</text>
+            <text x="294" y="80" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="600" fill="var(--on-surface)">Lebar = 10 cm</text>
+            <text x="150" y="81" text-anchor="middle" font-family="Geist Mono, monospace" font-size="12" fill="var(--secondary)">Keliling = 60 cm</text>
+          </svg>
+        </div>`;
+      }
+      return ``;
+    }
+
+    function isQuestionAnswered(q) {
+      const ans = appState.answers[q.id];
+      if (q.type === `PG`) {
+        return typeof ans === `string` && ans.length > 0;
+      }
+      if (q.type === `PGK`) {
+        return Array.isArray(ans) && ans.length > 0;
+      }
+      if (q.type === `BS`) {
+        if (!ans || typeof ans !== `object`) return false;
+        return Object.keys(ans).length === q.statements.length;
+      }
+      return false;
+    }
+
+    function evaluateQuestion(q) {
+      const ans = appState.answers[q.id];
+      if (!isQuestionAnswered(q)) {
+        return { status: `unanswered`, score: 0, maxScore: 1, detail: `Belum dijawab` };
+      }
+
+      if (q.type === `PG`) {
+        const ok = ans === q.answer;
+        return {
+          status: ok ? `correct` : `wrong`,
+          score: ok ? 1 : 0,
+          maxScore: 1,
+          detail: ok ? `Benar` : `Salah`
+        };
+      }
+
+      if (q.type === `PGK`) {
+        const selected = Array.isArray(ans) ? ans : [];
+        const keySet = new Set(q.answer);
+        let rightCount = 0;
+        let wrongCount = 0;
+        for (let i = 0; i < selected.length; i++) {
+          if (keySet.has(selected[i])) {
+            rightCount++;
+          } else {
+            wrongCount++;
+          }
+        }
+        const raw = Math.max(0, (rightCount - wrongCount) / q.answer.length);
+        const exact = rightCount === q.answer.length && wrongCount === 0;
+        let status = `wrong`;
+        if (exact) status = `correct`;
+        else if (raw > 0) status = `partial`;
+        return {
+          status: status,
+          score: raw,
+          maxScore: 1,
+          detail: `${rightCount} tepat, ${wrongCount} keliru`
+        };
+      }
+
+      if (q.type === `BS`) {
+        const map = ans || {};
+        let correctRows = 0;
+        for (let i = 0; i < q.statements.length; i++) {
+          if (map[i] === q.statements[i].answer) {
+            correctRows++;
+          }
+        }
+        const score = correctRows / q.statements.length;
+        let status = `wrong`;
+        if (correctRows === q.statements.length) status = `correct`;
+        else if (correctRows > 0) status = `partial`;
+        return {
+          status: status,
+          score: score,
+          maxScore: 1,
+          detail: `${correctRows}/${q.statements.length} pernyataan benar`
+        };
+      }
+
+      return { status: `unanswered`, score: 0, maxScore: 1, detail: `` };
+    }
+
+    function isGraded(q) {
+      return appState.examSubmitted || Boolean(appState.checked[q.id]);
+    }
+
+    function getFilteredQuestions() {
+      return QUESTIONS.filter(function(q) {
+        if (appState.topicFilter !== `ALL` && q.topic !== appState.topicFilter) {
+          return false;
+        }
+        if (appState.examSubmitted && appState.reviewFilter === `INCORRECT`) {
+          const res = evaluateQuestion(q);
+          return res.status !== `correct`;
+        }
+        if (appState.reviewFilter === `FLAGGED`) {
+          return Boolean(appState.flagged[q.id]);
+        }
+        return true;
+      });
+    }
+
+    function formatTime(sec) {
+      const s = Math.max(0, Math.floor(sec));
+      const mins = Math.floor(s / 60);
+      const rem = s % 60;
+      const mStr = mins < 10 ? `0${mins}` : `${mins}`;
+      const rStr = rem < 10 ? `0${rem}` : `${rem}`;
+      return `${mStr}:${rStr}`;
+    }
+
+    function formatScore100(val) {
+      return val.toFixed(1).replace(`.`, `,`);
+    }
+
+    function formatPoint(val) {
+      return val.toFixed(2).replace(`.`, `,`);
+    }
+
+    function persistState() {
+      if (window.notebookAppApi && typeof window.notebookAppApi.setAppState === `function`) {
+        window.notebookAppApi.setAppState(appState).catch(function() {});
+      }
+    }
+
+    function renderMath(targetEl) {
+      if (!targetEl) return;
+      if (typeof renderMathInElement === `function`) {
+        renderMathInElement(targetEl, {
+          delimiters: [
+            { left: `\\[`, right: `\\]`, display: true },
+            { left: `\\(`, right: `\\)`, display: false }
+          ],
+          throwOnError: false
+        });
+      }
+    }
+
+    function refreshIcons() {
+      if (window.lucide && typeof window.lucide.createIcons === `function`) {
+        window.lucide.createIcons();
+      }
+    }
+
+    function updateTimerDisplay() {
+      const clockEl = document.getElementById(`timer-clock`);
+      const displayEl = document.getElementById(`timer-display`);
+      const barEl = document.getElementById(`timer-bar-fill`);
+      const tagEl = document.getElementById(`timer-state-tag`);
+      const toggleBtn = document.getElementById(`btn-timer-toggle`);
+
+      if (clockEl) clockEl.textContent = formatTime(appState.remainingSeconds);
+
+      const pct = Math.max(0, Math.min(100, (appState.remainingSeconds / TOTAL_SECONDS) * 100));
+      if (barEl) {
+        barEl.style.width = `${pct}%`;
+        barEl.classList.remove(`is-warning`, `is-critical`);
+        if (appState.remainingSeconds <= 300) {
+          barEl.classList.add(`is-critical`);
+        } else if (appState.remainingSeconds <= 900) {
+          barEl.classList.add(`is-warning`);
+        }
+      }
+
+      if (displayEl) {
+        displayEl.classList.remove(`is-warning`, `is-critical`);
+        if (appState.remainingSeconds <= 300) {
+          displayEl.classList.add(`is-critical`);
+        } else if (appState.remainingSeconds <= 900) {
+          displayEl.classList.add(`is-warning`);
+        }
+      }
+
+      if (tagEl) {
+        if (appState.examSubmitted) {
+          tagEl.textContent = `Selesai`;
+        } else if (appState.remainingSeconds <= 0) {
+          tagEl.textContent = `Waktu Habis`;
+        } else if (appState.timerRunning) {
+          tagEl.textContent = `Aktif`;
+        } else {
+          tagEl.textContent = `Dijeda`;
+        }
+      }
+
+      if (toggleBtn) {
+        toggleBtn.disabled = appState.examSubmitted || appState.remainingSeconds <= 0;
+        toggleBtn.textContent = appState.timerRunning ? `Jeda` : `Lanjutkan`;
+      }
+    }
+
+    function startTimerLoop() {
+      if (timerIntervalId !== null) {
+        clearInterval(timerIntervalId);
+      }
+      timerIntervalId = setInterval(function() {
+        if (!appState.timerRunning || appState.examSubmitted) return;
+        if (appState.remainingSeconds > 0) {
+          appState.remainingSeconds--;
+          updateTimerDisplay();
+          if (appState.remainingSeconds % 10 === 0) {
+            persistState();
+          }
+          if (appState.remainingSeconds === 0) {
+            appState.timerRunning = false;
+            finishExam(true);
+          }
+        }
+      }, 1000);
+    }
+
+    function toggleTimer() {
+      if (appState.examSubmitted || appState.remainingSeconds <= 0) return;
+      appState.timerRunning = !appState.timerRunning;
+      updateTimerDisplay();
+      persistState();
+    }
+
+    function resetTimer(btn) {
+      if (!btn) return;
+      if (btn.dataset.armed !== `true`) {
+        btn.dataset.armed = `true`;
+        btn.textContent = `Konfirmasi Reset?`;
+        setTimeout(function() {
+          if (btn && btn.dataset.armed === `true`) {
+            btn.dataset.armed = `false`;
+            btn.textContent = `Reset 120m`;
+          }
+        }, 3500);
+        return;
+      }
+      btn.dataset.armed = `false`;
+      btn.textContent = `Reset 120m`;
+      appState.remainingSeconds = TOTAL_SECONDS;
+      if (!appState.examSubmitted) {
+        appState.timerRunning = true;
+      }
+      updateTimerDisplay();
+      persistState();
+    }
+
+    function selectPG(qId, key) {
+      if (appState.examSubmitted) return;
+      appState.answers[qId] = key;
+      persistState();
+      renderAll();
+    }
+
+    function togglePGK(qId, key) {
+      if (appState.examSubmitted) return;
+      const current = Array.isArray(appState.answers[qId]) ? appState.answers[qId].slice() : [];
+      const idx = current.indexOf(key);
+      if (idx >= 0) {
+        current.splice(idx, 1);
+      } else {
+        current.push(key);
+      }
+      appState.answers[qId] = current;
+      persistState();
+      renderAll();
+    }
+
+    function selectBS(qId, rowIdx, val) {
+      if (appState.examSubmitted) return;
+      const current = appState.answers[qId] && typeof appState.answers[qId] === `object`
+        ? Object.assign({}, appState.answers[qId])
+        : {};
+      current[rowIdx] = val;
+      appState.answers[qId] = current;
+      persistState();
+      renderAll();
+    }
+
+    function toggleFlag(qId) {
+      if (appState.flagged[qId]) {
+        delete appState.flagged[qId];
+      } else {
+        appState.flagged[qId] = true;
+      }
+      persistState();
+      renderAll();
+    }
+
+    function checkSingleQuestion(qId) {
+      appState.checked[qId] = true;
+      persistState();
+      renderAll();
+    }
+
+    function resetSingleQuestion(qId) {
+      if (appState.examSubmitted) return;
+      delete appState.answers[qId];
+      delete appState.checked[qId];
+      persistState();
+      renderAll();
+    }
+
+    function jumpToQuestion(qId) {
+      appState.currentQuestionId = qId;
+      persistState();
+      renderAll();
+      if (appState.viewMode === `list`) {
+        const card = document.getElementById(`question-card-${qId}`);
+        if (card) {
+          card.scrollIntoView({ behavior: `smooth`, block: `start` });
+        }
+      }
+    }
+
+    function stepQuestion(delta) {
+      const list = getFilteredQuestions();
+      if (list.length === 0) return;
+      let idx = list.findIndex(function(q) { return q.id === appState.currentQuestionId; });
+      if (idx === -1) idx = 0;
+      const nextIdx = Math.max(0, Math.min(list.length - 1, idx + delta));
+      appState.currentQuestionId = list[nextIdx].id;
+      persistState();
+      renderAll();
+    }
+
+    function setViewMode(mode) {
+      appState.viewMode = mode;
+      persistState();
+      renderAll();
+    }
+
+    function setTopicFilter(topic) {
+      appState.topicFilter = topic;
+      const list = getFilteredQuestions();
+      if (list.length > 0 && !list.some(function(q) { return q.id === appState.currentQuestionId; })) {
+        appState.currentQuestionId = list[0].id;
+      }
+      persistState();
+      renderAll();
+    }
+
+    function setReviewFilter(mode) {
+      appState.reviewFilter = mode;
+      const list = getFilteredQuestions();
+      if (list.length > 0 && !list.some(function(q) { return q.id === appState.currentQuestionId; })) {
+        appState.currentQuestionId = list[0].id;
+      }
+      persistState();
+      renderAll();
+    }
+
+    function finishExam(autoExpired) {
+      appState.examSubmitted = true;
+      appState.timerRunning = false;
+      for (let i = 0; i < QUESTIONS.length; i++) {
+        appState.checked[QUESTIONS[i].id] = true;
+      }
+      const fb = document.getElementById(`sidebar-feedback`);
+      if (fb) {
+        fb.innerHTML = autoExpired
+          ? `<div class="inline-notice">Waktu 120 menit telah habis. Skor akhir dihitung otomatis.</div>`
+          : ``;
+      }
+      persistState();
+      renderAll();
+      const rep = document.getElementById(`report-container`);
+      if (rep) {
+        rep.scrollIntoView({ behavior: `smooth`, block: `start` });
+      }
+    }
+
+    function resetAllAnswers(btn) {
+      if (!btn) return;
+      if (btn.dataset.armed !== `true`) {
+        btn.dataset.armed = `true`;
+        btn.classList.remove(`btn--danger-outline`);
+        btn.classList.add(`btn--danger-armed`);
+        btn.textContent = `Klik Lagi untuk Reset Semua`;
+        setTimeout(function() {
+          if (btn && btn.dataset.armed === `true`) {
+            btn.dataset.armed = `false`;
+            btn.classList.remove(`btn--danger-armed`);
+            btn.classList.add(`btn--danger-outline`);
+            btn.textContent = `Reset Semua Jawaban`;
+          }
+        }, 4000);
+        return;
+      }
+      btn.dataset.armed = `false`;
+      btn.classList.remove(`btn--danger-armed`);
+      btn.classList.add(`btn--danger-outline`);
+      btn.textContent = `Reset Semua Jawaban`;
+
+      appState.answers = {};
+      appState.checked = {};
+      appState.flagged = {};
+      appState.examSubmitted = false;
+      appState.reviewFilter = `ALL`;
+      appState.remainingSeconds = TOTAL_SECONDS;
+      appState.timerRunning = true;
+      appState.currentQuestionId = 1;
+      const fb = document.getElementById(`sidebar-feedback`);
+      if (fb) fb.innerHTML = ``;
+      persistState();
+      renderAll();
+    }
+
+    function computeScoreSummary() {
+      let totalPoints = 0;
+      let exactCorrectCount = 0;
+      let partialCount = 0;
+      let wrongCount = 0;
+      let unansweredCount = 0;
+
+      const byTopic = {};
+      const byLevel = { L1: { score: 0, count: 0 }, L2: { score: 0, count: 0 }, L3: { score: 0, count: 0 } };
+      const byType = { PG: { score: 0, count: 0 }, PGK: { score: 0, count: 0 }, BS: { score: 0, count: 0 } };
+
+      for (let i = 0; i < QUESTIONS.length; i++) {
+        const q = QUESTIONS[i];
+        const res = evaluateQuestion(q);
+        totalPoints += res.score;
+        if (res.status === `correct`) exactCorrectCount++;
+        else if (res.status === `partial`) partialCount++;
+        else if (res.status === `wrong`) wrongCount++;
+        else unansweredCount++;
+
+        if (!byTopic[q.topic]) {
+          byTopic[q.topic] = { score: 0, count: 0 };
+        }
+        byTopic[q.topic].score += res.score;
+        byTopic[q.topic].count += 1;
+
+        byLevel[q.level].score += res.score;
+        byLevel[q.level].count += 1;
+
+        byType[q.type].score += res.score;
+        byType[q.type].count += 1;
+      }
+
+      const finalScore100 = (totalPoints / QUESTIONS.length) * 100;
+      return {
+        totalPoints: totalPoints,
+        finalScore100: finalScore100,
+        exactCorrectCount: exactCorrectCount,
+        partialCount: partialCount,
+        wrongCount: wrongCount,
+        unansweredCount: unansweredCount,
+        byTopic: byTopic,
+        byLevel: byLevel,
+        byType: byType
+      };
+    }
+
+    function exportSummary() {
+      const summary = computeScoreSummary();
+      const usedSeconds = TOTAL_SECONDS - appState.remainingSeconds;
+      const lines = [
+        `RINGKASAN HASIL LATIHAN SAS GANJIL MATEMATIKA KELAS VII`,
+        `SMPN 17 SURABAYA — TAHUN PELAJARAN 2026/2027`,
+        `========================================================`,
+        `Nilai Akhir (Skala 100) : ${formatScore100(summary.finalScore100)}`,
+        `Total Poin              : ${formatPoint(summary.totalPoints)} / 35,00`,
+        `Status KKTP (75,0)      : ${summary.finalScore100 >= 75 ? 'TUNTAS' : 'PERLU LATIHAN LANJUTAN'}`,
+        `Waktu Terpakai          : ${formatTime(usedSeconds)} dari 120:00`,
+        `Benar Sempurna          : ${summary.exactCorrectCount} soal`,
+        `Benar Sebagian          : ${summary.partialCount} soal`,
+        `Salah                   : ${summary.wrongCount} soal`,
+        `Belum Dijawab           : ${summary.unansweredCount} soal`,
+        ``,
+        `RINCIAN PER LINGKUP MATERI:`,
+        ...Object.keys(summary.byTopic).map(function(topic) {
+          const item = summary.byTopic[topic];
+          return `- ${topic}: ${formatPoint(item.score)}/${item.count} (${Math.round((item.score / item.count) * 100)}%)`;
+        }),
+        ``,
+        `RINCIAN PER SOAL:`
+      ];
+
+      for (let i = 0; i < QUESTIONS.length; i++) {
+        const q = QUESTIONS[i];
+        const res = evaluateQuestion(q);
+        const keyStr = q.type === `PG`
+          ? q.answer
+          : q.type === `PGK`
+            ? q.answer.join(`, `)
+            : q.statements.map(function(s, idx) { return `${idx + 1}:${s.answer ? 'B' : 'S'}`; }).join(` `);
+        lines.push(`No ${q.id < 10 ? '0' + q.id : q.id} [${q.typeLabel} | ${q.level}] -> ${res.status.toUpperCase()} (${formatPoint(res.score)} poin) | Kunci: ${keyStr}`);
+      }
+
+      const content = lines.join(`\n`);
+      if (window.notebookAppApi && typeof window.notebookAppApi.triggerFileDownload === `function`) {
+        window.notebookAppApi.triggerFileDownload({
+          content: content,
+          contentType: `text/plain`,
+          encoding: `UTF-8`,
+          filename: `hasil-latihan-sas-matematika-kelas7.txt`
+        });
+      }
+    }
+
+    function renderReportCard() {
+      const container = document.getElementById(`report-container`);
+      if (!container) return;
+
+      if (!appState.examSubmitted) {
+        container.innerHTML = ``;
+        return;
+      }
+
+      const s = computeScoreSummary();
+      const passed = s.finalScore100 >= 75;
+      const usedSeconds = TOTAL_SECONDS - appState.remainingSeconds;
+
+      const topicKeys = Object.keys(s.byTopic);
+      const topicRows = topicKeys.map(function(topic) {
+        const item = s.byTopic[topic];
+        const pct = Math.round((item.score / item.count) * 100);
+        return `<div class="breakdown-row">
+          <div class="breakdown-row-head">
+            <span>${topic}</span>
+            <span class="breakdown-row-val">${formatPoint(item.score)}/${item.count} (${pct}%)</span>
+          </div>
+          <div class="breakdown-track"><div class="breakdown-fill" style="width:${pct}%"></div></div>
+        </div>`;
+      }).join(``);
+
+      const levelLabels = {
+        L1: `L1 · Pengetahuan/Pemahaman`,
+        L2: `L2 · Aplikasi`,
+        L3: `L3 · Penalaran`
+      };
+      const levelRows = [`L1`, `L2`, `L3`].map(function(lvl) {
+        const item = s.byLevel[lvl];
+        const pct = item.count > 0 ? Math.round((item.score / item.count) * 100) : 0;
+        return `<div class="breakdown-row">
+          <div class="breakdown-row-head">
+            <span>${levelLabels[lvl]}</span>
+            <span class="breakdown-row-val">${formatPoint(item.score)}/${item.count} (${pct}%)</span>
+          </div>
+          <div class="breakdown-track"><div class="breakdown-fill" style="width:${pct}%"></div></div>
+        </div>`;
+      }).join(``);
+
+      const typeLabels = {
+        PG: `Pilihan Ganda (24)`,
+        PGK: `PG Kompleks (7)`,
+        BS: `Benar / Salah (4)`
+      };
+      const typeRows = [`PG`, `PGK`, `BS`].map(function(tp) {
+        const item = s.byType[tp];
+        const pct = item.count > 0 ? Math.round((item.score / item.count) * 100) : 0;
+        return `<div class="breakdown-row">
+          <div class="breakdown-row-head">
+            <span>${typeLabels[tp]}</span>
+            <span class="breakdown-row-val">${formatPoint(item.score)}/${item.count} (${pct}%)</span>
+          </div>
+          <div class="breakdown-track"><div class="breakdown-fill" style="width:${pct}%"></div></div>
+        </div>`;
+      }).join(``);
+
+      container.innerHTML = `<div class="report-card">
+        <div class="report-top">
+          <div class="score-hero">
+            <div class="score-hero-val">${formatScore100(s.finalScore100)}</div>
+            <div class="score-hero-sub">Nilai Akhir (Skala 100)</div>
+          </div>
+          <div>
+            <span class="verdict-badge ${passed ? 'verdict-badge--pass' : 'verdict-badge--retry'}">
+              ${passed ? 'Tuntas KKTP (≥ 75,0)' : 'Perlu Latihan Lanjutan (< 75,0)'}
+            </span>
+            <h2 class="title" style="font-size: var(--headline-size); margin-bottom: var(--space-xs);">
+              Rekap Skor Akhir Latihan SAS Matematika
+            </h2>
+            <p style="margin: 0; color: var(--on-surface-variant); font-size: 0.9375rem;">
+              Total poin: <strong>${formatPoint(s.totalPoints)} / 35,00</strong> ·
+              Benar sempurna: <strong>${s.exactCorrectCount}</strong> ·
+              Benar sebagian: <strong>${s.partialCount}</strong> ·
+              Salah: <strong>${s.wrongCount}</strong> ·
+              Kosong: <strong>${s.unansweredCount}</strong> ·
+              Waktu terpakai: <strong>${formatTime(usedSeconds)}</strong>.
+            </p>
+          </div>
+        </div>
+
+        <div class="report-summary-grid">
+          <div class="breakdown-panel">
+            <h3 class="breakdown-title">Capaian per Lingkup Materi</h3>
+            ${topicRows}
+          </div>
+          <div class="breakdown-panel">
+            <h3 class="breakdown-title">Capaian per Level Kognitif</h3>
+            ${levelRows}
+          </div>
+          <div class="breakdown-panel">
+            <h3 class="breakdown-title">Capaian per Bentuk Soal</h3>
+            ${typeRows}
+          </div>
+        </div>
+
+        <div class="report-actions">
+          <button type="button" class="btn ${appState.reviewFilter === 'ALL' ? 'btn--primary' : 'btn--secondary'}" onclick="setReviewFilter('ALL')">
+            Tinjau Semua Soal (35)
+          </button>
+          <button type="button" class="btn ${appState.reviewFilter === 'INCORRECT' ? 'btn--primary' : 'btn--secondary'}" onclick="setReviewFilter('INCORRECT')">
+            Fokus Soal Belum Sempurna (${35 - s.exactCorrectCount})
+          </button>
+          <button type="button" class="btn btn--secondary" onclick="setViewMode('list')">
+            Buka Semua Pembahasan dalam Daftar
+          </button>
+        </div>
+      </div>`;
+    }
+
+    function renderQuestionCard(q, listLength, idxInList) {
+      const graded = isGraded(q);
+      const evalRes = graded ? evaluateQuestion(q) : null;
+      const isFlagged = Boolean(appState.flagged[q.id]);
+      const qNumStr = q.id < 10 ? `0${q.id}` : `${q.id}`;
+      const levelNames = {
+        L1: `L1 · Pemahaman`,
+        L2: `L2 · Aplikasi`,
+        L3: `L3 · Penalaran`
+      };
+
+      let inputHtml = ``;
+      if (q.type === `PG`) {
+        const selectedKey = appState.answers[q.id] || ``;
+        const optsHtml = q.options.map(function(opt) {
+          const isSel = selectedKey === opt.key;
+          const isKey = opt.key === q.answer;
+          let cls = `option-btn`;
+          let statusTag = ``;
+
+          if (graded) {
+            if (isKey) {
+              cls += ` is-correct`;
+              statusTag = `<span class="option-status-tag option-status-tag--correct">Kunci</span>`;
+            } else if (isSel && !isKey) {
+              cls += ` is-wrong`;
+              statusTag = `<span class="option-status-tag option-status-tag--wrong">Pilihanmu</span>`;
+            }
+          } else if (isSel) {
+            cls += ` is-selected`;
+          }
+
+          return `<button type="button" class="${cls}" ${appState.examSubmitted ? 'disabled' : ''} onclick="selectPG(${q.id}, '${opt.key}')">
+            <span class="option-btn-main">
+              <span class="option-key">${opt.key}</span>
+              <span>${opt.text}</span>
+            </span>
+            ${statusTag}
+          </button>`;
+        }).join(``);
+
+        inputHtml = `<div class="options-hint">Pilih satu jawaban yang paling tepat</div>
+          <div class="options-list" role="radiogroup" aria-label="Pilihan jawaban soal ${q.id}">${optsHtml}</div>`;
+      } else if (q.type === `PGK`) {
+        const selectedArr = Array.isArray(appState.answers[q.id]) ? appState.answers[q.id] : [];
+        const optsHtml = q.options.map(function(opt) {
+          const isSel = selectedArr.indexOf(opt.key) >= 0;
+          const isKey = q.answer.indexOf(opt.key) >= 0;
+          let cls = `option-btn`;
+          let statusTag = ``;
+
+          if (graded) {
+            if (isKey && isSel) {
+              cls += ` is-correct`;
+              statusTag = `<span class="option-status-tag option-status-tag--correct">Tepat</span>`;
+            } else if (isKey && !isSel) {
+              cls += ` is-missed`;
+              statusTag = `<span class="option-status-tag option-status-tag--missed">Seharusnya Dipilih</span>`;
+            } else if (!isKey && isSel) {
+              cls += ` is-wrong`;
+              statusTag = `<span class="option-status-tag option-status-tag--wrong">Keliru</span>`;
+            }
+          } else if (isSel) {
+            cls += ` is-selected`;
+          }
+
+          return `<button type="button" class="${cls}" ${appState.examSubmitted ? 'disabled' : ''} onclick="togglePGK(${q.id}, '${opt.key}')">
+            <span class="option-btn-main">
+              <span class="option-key">${isSel ? '✓' : opt.key}</span>
+              <span>${opt.text}</span>
+            </span>
+            ${statusTag}
+          </button>`;
+        }).join(``);
+
+        inputHtml = `<div class="options-hint">Pilihan Ganda Kompleks — pilih lebih dari satu pernyataan yang benar</div>
+          <div class="options-list" aria-label="Pilihan ganda kompleks soal ${q.id}">${optsHtml}</div>`;
+      } else if (q.type === `BS`) {
+        const map = appState.answers[q.id] && typeof appState.answers[q.id] === `object` ? appState.answers[q.id] : {};
+        const rowsHtml = q.statements.map(function(st, sIdx) {
+          const userVal = map[sIdx];
+          const hasChoice = typeof userVal === `boolean`;
+          const isCorrectRow = graded && hasChoice && userVal === st.answer;
+          const isWrongRow = graded && (!hasChoice || userVal !== st.answer);
+
+          let rowCls = `bs-row`;
+          if (graded) {
+            rowCls += isCorrectRow ? ` is-row-correct` : ` is-row-wrong`;
+          }
+
+          let trueCls = `bs-choice`;
+          let falseCls = `bs-choice`;
+          if (graded) {
+            if (st.answer === true) trueCls += ` is-key-match`;
+            else if (userVal === true) trueCls += ` is-key-miss`;
+
+            if (st.answer === false) falseCls += ` is-key-match`;
+            else if (userVal === false) falseCls += ` is-key-miss`;
+          } else {
+            if (userVal === true) trueCls += ` is-selected`;
+            if (userVal === false) falseCls += ` is-selected`;
+          }
+
+          let fbLine = ``;
+          if (graded) {
+            const keyWord = st.answer ? `Benar` : `Salah`;
+            fbLine = isCorrectRow
+              ? `<div class="bs-feedback-label bs-feedback-label--ok">Jawabanmu tepat (${keyWord})</div>`
+              : `<div class="bs-feedback-label bs-feedback-label--err">${hasChoice ? 'Kurang tepat' : 'Belum dipilih'} — Kunci pernyataan ini: ${keyWord}</div>`;
+          }
+
+          return `<div class="${rowCls}">
+            <div class="bs-statement">
+              <span class="bs-num">${sIdx + 1}.</span>
+              <span>${st.text}</span>
+            </div>
+            <div class="bs-actions" role="group" aria-label="Pernyataan ${sIdx + 1}">
+              <button type="button" class="${trueCls}" ${appState.examSubmitted ? 'disabled' : ''} onclick="selectBS(${q.id}, ${sIdx}, true)">Benar</button>
+              <button type="button" class="${falseCls}" ${appState.examSubmitted ? 'disabled' : ''} onclick="selectBS(${q.id}, ${sIdx}, false)">Salah</button>
+            </div>
+            ${fbLine}
+          </div>`;
+        }).join(``);
+
+        inputHtml = `<div class="options-hint">Pilih Benar atau Salah untuk setiap pernyataan</div>
+          <div class="bs-list">${rowsHtml}</div>`;
+      }
+
+      let explanationHtml = ``;
+      if (graded && evalRes) {
+        let bannerCls = `explanation-banner--wrong`;
+        let bannerTitle = `Belum Tepat`;
+        if (evalRes.status === `correct`) {
+          bannerCls = `explanation-banner--correct`;
+          bannerTitle = `Jawaban Benar Sempurna`;
+        } else if (evalRes.status === `partial`) {
+          bannerCls = `explanation-banner--partial`;
+          bannerTitle = `Benar Sebagian`;
+        } else if (evalRes.status === `unanswered`) {
+          bannerCls = `explanation-banner--wrong`;
+          bannerTitle = `Belum Dijawab`;
+        }
+
+        const keyDisplay = q.type === `PG`
+          ? `Kunci Jawaban: ${q.answer}`
+          : q.type === `PGK`
+            ? `Kunci Jawaban: ${q.answer.join(`, `)}`
+            : `Kunci Jawaban: ${q.statements.map(function(st, i) { return `(${i + 1}) ${st.answer ? 'Benar' : 'Salah'}`; }).join(` · `)}`;
+
+        explanationHtml = `<div class="explanation-box">
+          <div class="explanation-banner ${bannerCls}">
+            <span>${bannerTitle} (${evalRes.detail})</span>
+            <span style="font-family: var(--font-label); font-variant-numeric: tabular-nums;">+${formatPoint(evalRes.score)} poin</span>
+          </div>
+          <div class="explanation-body">
+            <div class="explanation-key">${keyDisplay}</div>
+            <div><strong>Pembahasan Rinci:</strong> ${q.explanation}</div>
+          </div>
+        </div>`;
+      }
+
+      const prevDisabled = idxInList <= 0 ? `disabled` : ``;
+      const nextDisabled = idxInList >= listLength - 1 ? `disabled` : ``;
+      const singleNavHtml = appState.viewMode === `single`
+        ? `<div class="question-actions-group">
+            <button type="button" class="btn btn--secondary" ${prevDisabled} onclick="stepQuestion(-1)">Sebelumnya</button>
+            <button type="button" class="btn btn--secondary" ${nextDisabled} onclick="stepQuestion(1)">Selanjutnya</button>
+          </div>`
+        : ``;
+
+      const checkOrResetHtml = !appState.examSubmitted
+        ? (graded
+          ? `<button type="button" class="btn btn--secondary" onclick="resetSingleQuestion(${q.id})">Coba Ulang Soal Ini</button>`
+          : `<button type="button" class="btn btn--accent" onclick="checkSingleQuestion(${q.id})">Periksa Jawaban</button>`)
+        : ``;
+
+      return `<article class="figure-card question-card" id="question-card-${q.id}">
+        <div class="question-header">
+          <div class="question-header-left">
+            <span class="index-num">SOAL ${qNumStr}</span>
+            <span class="tag-chip tag-chip--topic">${q.topic}</span>
+            <span class="tag-chip">${q.typeLabel}</span>
+            <span class="tag-chip tag-chip--level">${levelNames[q.level]}</span>
+          </div>
+          <button type="button" class="btn btn--flag ${isFlagged ? 'is-flagged' : ''}" onclick="toggleFlag(${q.id})">
+            ${isFlagged ? 'Ditandai Ragu' : 'Tandai Ragu'}
+          </button>
+        </div>
+
+        <div class="indicator-note">
+          <strong>Indikator:</strong>${q.indicator}
+        </div>
+
+        <div class="question-stem">${q.stem}</div>
+        ${q.diagram ? getDiagramSvg(q.diagram) : ``}
+        ${inputHtml}
+
+        <div class="question-actions">
+          <div class="question-actions-group">
+            ${checkOrResetHtml}
+          </div>
+          ${singleNavHtml}
+        </div>
+
+        ${explanationHtml}
+      </article>`;
+    }
+
+    function renderQuestionsWorkspace() {
+      const container = document.getElementById(`questions-container`);
+      const statusEl = document.getElementById(`workspace-status`);
+      const singleBtn = document.getElementById(`btn-view-single`);
+      const listBtn = document.getElementById(`btn-view-list`);
+      if (!container) return;
+
+      if (singleBtn && listBtn) {
+        singleBtn.classList.toggle(`is-active`, appState.viewMode === `single`);
+        listBtn.classList.toggle(`is-active`, appState.viewMode === `list`);
+      }
+
+      const filtered = getFilteredQuestions();
+      if (filtered.length === 0) {
+        if (statusEl) statusEl.textContent = `0 soal sesuai filter`;
+        container.innerHTML = `<div class="empty-filter-box">
+          <h3 style="margin: 0 0 var(--space-xs) 0; font-family: var(--font-headline);">Tidak ada soal pada filter ini</h3>
+          <p style="margin: 0 0 var(--space-md) 0; color: var(--on-surface-variant);">
+            Semua soal pada lingkup materi atau kategori tinjauan ini tidak ditemukan atau sudah dijawab benar sempurna.
+          </p>
+          <button type="button" class="btn btn--primary" onclick="setReviewFilter('ALL'); setTopicFilter('ALL');">Tampilkan Semua 35 Soal</button>
+        </div>`;
+        return;
+      }
+
+      if (appState.viewMode === `single`) {
+        let idx = filtered.findIndex(function(q) { return q.id === appState.currentQuestionId; });
+        if (idx === -1) {
+          idx = 0;
+          appState.currentQuestionId = filtered[0].id;
+        }
+        const activeQ = filtered[idx];
+        if (statusEl) {
+          statusEl.textContent = `Soal ${activeQ.id < 10 ? '0' + activeQ.id : activeQ.id} (${idx + 1} dari ${filtered.length} pada tampilan ini)`;
+        }
+        container.innerHTML = renderQuestionCard(activeQ, filtered.length, idx);
+      } else {
+        if (statusEl) {
+          statusEl.textContent = `Menampilkan ${filtered.length} soal`;
+        }
+        container.innerHTML = filtered.map(function(q, idx) {
+          return renderQuestionCard(q, filtered.length, idx);
+        }).join(``);
+      }
+
+      renderMath(container);
+    }
+
+    function renderSidebar() {
+      const answeredEl = document.getElementById(`stat-answered`);
+      const checkedEl = document.getElementById(`stat-checked`);
+      const flaggedEl = document.getElementById(`stat-flagged`);
+      const navGrid = document.getElementById(`nav-grid`);
+      const topicSelect = document.getElementById(`topic-filter`);
+      const finishBtn = document.getElementById(`btn-finish-exam`);
+
+      let answeredCount = 0;
+      let checkedCount = 0;
+      let flaggedCount = 0;
+
+      for (let i = 0; i < QUESTIONS.length; i++) {
+        const q = QUESTIONS[i];
+        if (isQuestionAnswered(q)) answeredCount++;
+        if (isGraded(q)) checkedCount++;
+        if (appState.flagged[q.id]) flaggedCount++;
+      }
+
+      if (answeredEl) answeredEl.textContent = `${answeredCount}/35`;
+      if (checkedEl) checkedEl.textContent = `${checkedCount}`;
+      if (flaggedEl) flaggedEl.textContent = `${flaggedCount}`;
+      if (topicSelect) topicSelect.value = appState.topicFilter;
+      if (finishBtn) {
+        finishBtn.textContent = appState.examSubmitted
+          ? `Skor Akhir Telah Dihitung`
+          : `Selesai & Hitung Skor Akhir`;
+        finishBtn.disabled = appState.examSubmitted;
+      }
+
+      if (navGrid) {
+        const visibleSet = new Set(getFilteredQuestions().map(function(q) { return q.id; }));
+        navGrid.innerHTML = QUESTIONS.map(function(q) {
+          const numStr = q.id < 10 ? `0${q.id}` : `${q.id}`;
+          let cls = `nav-cell`;
+          const graded = isGraded(q);
+          if (graded) {
+            const res = evaluateQuestion(q);
+            if (res.status === `correct`) cls += ` is-graded-correct`;
+            else if (res.status === `partial`) cls += ` is-graded-partial`;
+            else cls += ` is-graded-wrong`;
+          } else if (appState.flagged[q.id]) {
+            cls += ` is-flagged`;
+          } else if (isQuestionAnswered(q)) {
+            cls += ` is-answered`;
+          }
+
+          if (q.id === appState.currentQuestionId) {
+            cls += ` is-current`;
+          }
+          if (!visibleSet.has(q.id)) {
+            cls += ` is-dimmed`;
+          }
+
+          return `<button type="button" class="${cls}" onclick="jumpToQuestion(${q.id})" aria-label="Buka soal nomor ${q.id}">${numStr}</button>`;
+        }).join(``);
+      }
+
+      updateTimerDisplay();
+    }
+
+    function renderAll() {
+      renderReportCard();
+      renderQuestionsWorkspace();
+      renderSidebar();
+      refreshIcons();
+    }
+
+    async function initApp() {
+      try {
+        if (window.notebookAppApi && typeof window.notebookAppApi.getAppState === `function`) {
+          const saved = await window.notebookAppApi.getAppState();
+          if (saved && typeof saved === `object`) {
+            if (typeof saved.currentQuestionId === `number`) appState.currentQuestionId = saved.currentQuestionId;
+            if (saved.viewMode === `single` || saved.viewMode === `list`) appState.viewMode = saved.viewMode;
+            if (typeof saved.topicFilter === `string`) appState.topicFilter = saved.topicFilter;
+            if (typeof saved.reviewFilter === `string`) appState.reviewFilter = saved.reviewFilter;
+            if (saved.answers && typeof saved.answers === `object`) appState.answers = saved.answers;
+            if (saved.checked && typeof saved.checked === `object`) appState.checked = saved.checked;
+            if (saved.flagged && typeof saved.flagged === `object`) appState.flagged = saved.flagged;
+            if (typeof saved.remainingSeconds === `number`) appState.remainingSeconds = saved.remainingSeconds;
+            if (typeof saved.timerRunning === `boolean`) appState.timerRunning = saved.timerRunning;
+            if (typeof saved.examSubmitted === `boolean`) appState.examSubmitted = saved.examSubmitted;
+          }
+        }
+      } catch (e) {
+        // Fallback ke state awal jika gagal membaca state tersimpan
+      }
+
+      renderAll();
+      startTimerLoop();
+
+      // Pastikan KaTeX merender ulang jika skrip defer baru selesai dimuat
+      window.addEventListener(`load`, function() {
+        const container = document.getElementById(`questions-container`);
+        renderMath(container);
+        refreshIcons();
+      });
+
+      if (window.notebookAppApi && typeof window.notebookAppApi.notifyAppReady === `function`) {
+        window.notebookAppApi.notifyAppReady();
+      }
+    }
+
+    document.addEventListener(`DOMContentLoaded`, initApp);
+  </script>
+</body>
+</html>
